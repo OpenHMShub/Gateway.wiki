@@ -29,40 +29,40 @@ RITI project uses MS SQL Server as the main database management system for stori
 
 
 # Installation on Windows
-[RITI Documentation | Installation on Windows](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Installation-on-Windows) 
+[Installation on Windows](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation) 
 
-1. [Ignition Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Ignition-Setup)
+1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation#i-ignition-setup)
 
-2. [Сloning project from GIT](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#%D0%A1loning-project-from-GIT)
+2. [Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation#ii-microsoft-sql-server-setup)
 
-3. [Microsoft SQL Server Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Microsoft-SQL-Server-Setup)
+3. [Project-Setup](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation#iii-project-setup)
 
-4. [Database Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Database-Setup)
+4. [Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation#iv-database-setup)
 
-5. [Email Profile Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Email-Profile-Setup)
+5. [Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation#v-email-profile-setup)
 
 # Installation on Mac OS
-[RITI Documentation | Installation on Mac OS](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Installation-on-Windows) 
+[Installation on Mac OS](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation) 
 
-1. [Ignition Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Ignition-Setup)
+1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#i-ignition-setup)
 
-2. [Сloning project from GIT](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#%D0%A1loning-project-from-GIT)
+2. [Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#ii-microsoft-sql-server-setup)
 
-3. [Microsoft SQL Server Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Microsoft-SQL-Server-Setup)
+3. [Project-Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#iii-project-setup)
 
-4. [Database Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Database-Setup)
+4. [Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#iv-database-setup)
 
-5. [Email Profile Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Email-Profile-Setup)
+5. [Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#v-email-profile-setup)
 
 # Installation on Linux
-[RITI Documentation | Installation on Linux](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Installation-on-Windows) 
+[Installation on Linux](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation) 
 
-1. [Ignition Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Ignition-Setup)
+1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#i-ignition-setup)
 
-2. [Сloning project from GIT](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#%D0%A1loning-project-from-GIT)
+2. [Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#ii-microsoft-sql-server-setup)
 
-3. [Microsoft SQL Server Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Microsoft-SQL-Server-Setup)
+3. [Project-Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#iii-project-setup)
 
-4. [Database Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Database-Setup)
+4. [Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#iv-database-setup)
 
-5. [Email Profile Setup](https://hebronsoft.atlassian.net/wiki/spaces/F0undry/pages/2805923866/RITI+Documentation#Email-Profile-Setup)
+5. [Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#v-email-profile-setup)
