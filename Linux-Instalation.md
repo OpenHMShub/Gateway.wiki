@@ -14,11 +14,10 @@ Choose the method that best suits your environment and workflow.
 
 1. Visit the [Ignition download page](https://inductiveautomation.com/downloads/).
 
-2. Select the appropriate version for your Windows OS
+2. Press the **Download for Linux** button 
 
-3. Download and run the installer: 
-
-   1. Follow the on-screen instructions(till the installation location screen)
+3. Download and run the installer 
+   1. Follow the instructions provided. Here's [Linux - Install | Ignition User Manual](https://www.docs.inductiveautomation.com/docs/deprecated/installing-and-upgrading-prior-to-8014/linux-install) from Inductive University(till installation location screen)
 
    1. Choose a location for Ignition installation or use the default path(**this location will be used in later steps** for folder navigation to download Ignition projects )
 
@@ -28,16 +27,16 @@ Choose the method that best suits your environment and workflow.
 
    1. Any other ignition tools(designer, etc) are optional to download.
 
-    The [official guide](https://inductiveuniversity.com/videos/installing-ignition-on-windows/8.1) provided by Inductive University.
+    The [official guide](https://inductiveuniversity.com/videos/installing-ignition-on-Linux/8.1) provided by Inductive University.
 
 ### 2. Docker Container Usage
-1. **Install Docker on your Windows machine**
+1. **Install Docker on your Linux machine**
 
     1. Visit [Docker’s official website](https://www.docker.com/products/docker-desktop/).
 
-    1. Press the Download Docker Desktop button and select the appropriate version for your Windows OS and chipset version.
+    1. Press the Download Docker Desktop button. Choose 'Linux' 
 
-    1. Download and run the installer. Follow the on-screen instructions to complete the installation.
+    1. Follow the [Linux](https://docs.docker.com/desktop/setup/install/linux/) instructions provided.
 
 2. **Pull the Ignition Docker Image**
     1. Open Terminal and run the command to download the Ignition image:
@@ -78,29 +77,19 @@ Choose the method that best suits your environment and workflow.
 
     1. Click on the **Download Designer Launcher** button
 
-    1. Download Designer launcher for Windows
+    1. Download Designer launcher for Linux 
 
     1. Run the installer. Follow the on-screen instructions to complete the installation.
 
 # II. Microsoft SQL Server Setup
 
-### 1. Installation File Usage
-
-1. Visit the [official Microsoft SQL Server website](https://www.microsoft.com/uk-ua/sql-server/sql-server-downloads) 
-
-1. Select and download the appropriate SQL Server version for your operating system
-
-1. Download and run the installer. Follow the on-screen instructions to complete the installation.
-
-1. The [official guide](https://learn.microsoft.com/ru-ru/windows-server/get-started/get-started-with-windows-server) provided by Microsoft.
-
 ### 1. Docker Container Usage
 
-1. **Install Docker on your Windows machine**
+1. **Install Docker on your Linux machine**
 
     1. Visit [Docker’s official website](https://www.docker.com/products/docker-desktop/).
 
-    1. Press the Download Docker Desktop button and select the appropriate version for your Windows OS and chipset version.
+    1. Press the Download Docker Desktop button and select the appropriate version for your Linux OS.
 
     1. Download and run the installer. Follow the on-screen instructions to complete the installation.
 
