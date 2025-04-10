@@ -14,7 +14,7 @@ Choose the method that best suits your environment and workflow.
 
 1. Visit the [Ignition download page](https://inductiveautomation.com/downloads/).
 
-2. Select the appropriate version for your Windows OS
+2. Select the appropriate version for your Mac OS
 
 3. Download and run the installer: 
 
@@ -28,14 +28,21 @@ Choose the method that best suits your environment and workflow.
 
    1. Any other ignition tools(designer, etc) are optional to download.
 
-    The [official guide](https://inductiveuniversity.com/videos/installing-ignition-on-windows/8.1) provided by Inductive University.
+    The [official guide](https://inductiveuniversity.com/videos/installing-ignition-on-mac/8.1) provided by Inductive University.
 
 ### 2. Docker Container Usage
-1. **Install Docker on your Windows machine**
+1. **Install Docker on your Mac OS machine**
 
     1. Visit [Docker’s official website](https://www.docker.com/products/docker-desktop/).
 
-    1. Press the Download Docker Desktop button and select the appropriate version for your Windows OS and chipset version.
+    1. Press the Download Docker Desktop button and select the appropriate version for your Mac OS and chipset version.
+        * To find the chip or processor that your Mac uses, do the following:
+
+            1. Click the Apple icon on the menu bar at the top-left corner of your screen, and then select About This Mac.
+
+            1. The Chip/Processor information is displayed on the Overview tab in the **Chip** field.
+
+        For more information about the Apple Chip/Processor, read the [Apple Support Article](https://support.apple.com/en-gb/HT211814).
 
     1. Download and run the installer. Follow the on-screen instructions to complete the installation.
 
@@ -78,7 +85,7 @@ Choose the method that best suits your environment and workflow.
 
     1. Click on the **Download Designer Launcher** button
 
-    1. Download Designer launcher for Windows
+    1. Download Designer launcher for Mac OS
 
     1. Run the installer. Follow the on-screen instructions to complete the installation.
 
@@ -86,21 +93,15 @@ Choose the method that best suits your environment and workflow.
 
 ### 1. Installation File Usage
 
-1. Visit the [official Microsoft SQL Server website](https://www.microsoft.com/uk-ua/sql-server/sql-server-downloads) 
-
-1. Select and download the appropriate SQL Server version for your operating system
-
-1. Download and run the installer. Follow the on-screen instructions to complete the installation.
-
-1. The [official guide](https://learn.microsoft.com/ru-ru/windows-server/get-started/get-started-with-windows-server) provided by Microsoft.
+Mac OS does not natively support Microsoft SQL Server, as SQL Server is primarily designed to run on Windows. You can run SQL Server on a Mac using a Docker Container.
 
 ### 1. Docker Container Usage
 
-1. **Install Docker on your Windows machine**
+1. **Install Docker on your Mac OS machine**
 
     1. Visit [Docker’s official website](https://www.docker.com/products/docker-desktop/).
 
-    1. Press the Download Docker Desktop button and select the appropriate version for your Windows OS and chipset version.
+    1. Press the Download Docker Desktop button and select the appropriate version for your Mac OS and chipset version.
 
     1. Download and run the installer. Follow the on-screen instructions to complete the installation.
 
