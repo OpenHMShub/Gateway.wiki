@@ -1,7 +1,10 @@
-# trew
-1. efef
-1. fef
-    1. dfef
-1. efef
-    1. fefe
-        1. efe
+* RITI
+  * [Documentation notes](#)
+  * [RITI Documentation](#)
+  * Homeless Management System
+    * [LHN (Left Hand Navigation)](#)
+    * System Settings
+      * [User Role Matrix](#)
+  * [ERD schema](#)
+  * [WinterShelter Project](#)
+  * [Discovery project](#)
