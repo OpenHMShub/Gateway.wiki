@@ -7,13 +7,11 @@ Path: `url /data/perspective/client/RITI/`
 
 **Available Tabs and Data Sources:**
 
-* Overview
+* [Overview Welcome](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-welcome)
 
-* Overview Welcome
+* [Overview Hope U](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-hope-u)
 
-* Overview Hope U
-
-* Overview Residential
+* [Overview Residential](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-residential)
 
 ***
 
