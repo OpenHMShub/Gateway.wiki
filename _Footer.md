@@ -1,1 +1,0 @@
-https://github.com/OpenHMSHub/Documentation/wiki/RITI-%E2%80%90-Overview
