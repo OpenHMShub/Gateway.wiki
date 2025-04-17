@@ -1,6 +1,6 @@
 **Discovery** is the mobile version of the project, designed for quick access to important information directly from a phone. The app allows users to view data stored in the database without requiring authentication.
 
-Path: /data/perspective/client/WinterShelterPortal/Discovery
+Path: `/data/perspective/client/WinterShelterPortal/Discovery`
 
 🔹 Main Tabs: 
 
@@ -12,33 +12,28 @@ Path: /data/perspective/client/WinterShelterPortal/Discovery
 
 * Optimized for mobile devices and accessible via browser.
 
-![](https://github.com/user-attachments/assets/e1c60d4e-a0fd-4b95-b5de-c1ba2437101d.png) 
-![image](https://github.com/user-attachments/assets/ad6dea6d-70c5-4f6b-a371-e709f8e26b48)
-![image](https://github.com/user-attachments/assets/dde4eda6-8af7-4952-a1e2-08f180d62688)
-
 **Available Tabs and Data Sources:** TODO
 
-[Participants
+[Participants](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#participants)
 
-[Participants Detail
+[Participants Detail](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#participants-detail)
 
-[Winter Shelter Page
+[Winter Shelter](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#winter-shelter)
 
-[Winter Shelter Detail
+[Winter Shelter Detail](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#winter-shelter-detail)
 
-[Providers
+[Providers](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#providers)
 
-[Providers Detail
+[Providers Detail](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#providers-detail)
 
 ***
 
 ## Participants
-
-![image](https://github.com/user-attachments/assets/41503f3b-2cd7-42ba-8247-4f40be5a2d4a)
+![image](https://github.com/user-attachments/assets/3a459f82-8b5d-481e-b128-5a29734d68ba)
 
 The Participants page is accessible via the Participants button in the bottom menu. It allows users to view a list of all participants registered in the system.
 
-**Parth:** `/data/perspective/client/Discovery/`
+**Path:** `/data/perspective/client/Discovery/`
 
 **Ignition Designer Path:** `Participants/Dashboard/Participant_Dashboard`
 
@@ -60,11 +55,11 @@ The Participants page is accessible via the Participants button in the bottom me
 
 ### Participants Detail
 
-![image](https://github.com/user-attachments/assets/5f4a6a03-8381-428b-ae44-36642c597a4f)
+![image](https://github.com/user-attachments/assets/cfeb496e-4296-4a9a-aa53-b019846188f0)
 
 The Participants Detail page is accessible by clicking on a selected participant from the Participants page. This page provides detailed information about the selected participant, including their case notes and service records.
 
-**Parth: **`/data/perspective/client/Discovery/Participants/Detail/{participantId}`
+**Path: **`/data/perspective/client/Discovery/Participants/Detail/{participantId}`
 
 **Ignition Designer Path:** (Discovery) `Participants/Detail/Participant_Detail`
 
@@ -80,7 +75,7 @@ The Participants Detail page is accessible by clicking on a selected participant
 
 * Tables accessed by the view:
 
-* 1. `humans.Human; `
+* 1. `humans.Human;`
 
 * 2. `participant.Participant;`
 
@@ -100,11 +95,11 @@ The Participants Detail page is accessible by clicking on a selected participant
 
 ## Winter Shelter
 
-![image](https://github.com/user-attachments/assets/29ca418d-750f-47e3-a67f-08915fb322cf)
+![image](https://github.com/user-attachments/assets/3e6cbb67-2b7a-4f6f-b185-02af26d50b23)
 
 The Winter Shelter page is accessible via the Winter button in the bottom menu. It allows users to view a list of all congregations registered in the system.
 
-**Parth:** `/data/perspective/client/Discovery`
+**Path:** `/data/perspective/client/Discovery`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/WinterShelter_Dashboard`
 
@@ -130,11 +125,11 @@ The Winter Shelter page is accessible via the Winter button in the bottom menu. 
 
 ### Winter Shelter Detail
 
-![image](https://github.com/user-attachments/assets/9fe82586-c54a-446e-a066-d7763e4b490a)
+![image](https://github.com/user-attachments/assets/19a85892-ae02-49b3-9f1d-be94c9ea669a)
 
 The Winter Shelter Detail pag is accessible by clicking on a selected congragation from WINTER page. This page provides detailed information about the selected congregationn
 
-**Parth:** `/WinterShelter/Congregations/Detail/:locationId`
+**Path:** `/WinterShelter/Congregations/Detail/:locationId`
 
 **Ignition Designer Path:** `WinterShelter/Detail/WinterShelter_Detail`
 
@@ -154,11 +149,11 @@ The Winter Shelter Detail pag is accessible by clicking on a selected congragati
 
 ## Providers
 
-![image](https://github.com/user-attachments/assets/535e6c43-e62a-447f-a572-51b509b8c0ad)
+![image](https://github.com/user-attachments/assets/35cdce96-6fe6-49d1-85b8-eec93755bbcc)
 
 The Provider page is accessible via the Proviers button in the bottom menu. It allows users to view a list of all providers registered in the system.
 
-**Parth: **`/data/perspective/client/Discovery/Providers`
+**Path: **`/data/perspective/client/Discovery/Providers`
 
 **Ignition Designer Path:** `Providers/Dashboard/Provider_Dashboard`
 
@@ -176,11 +171,11 @@ The Provider page is accessible via the Proviers button in the bottom menu. It a
 
 ### Providers Detail
 
-![image](https://github.com/user-attachments/assets/c0a05cf7-ee81-40ae-bb14-d47f7fdf18e1)
+![image](https://github.com/user-attachments/assets/09d144fd-a542-40d4-be3c-87b84bdf74a5)
 
 The Providers Detail page is accessible by clicking on a selected provider from the Providers page. This page provides detailed information about the selected provider.
 
-**Parth:** `/data/perspective/client/Discovery/Providers/Detail/:trackID/:tab_id`
+**Path:** `/data/perspective/client/Discovery/Providers/Detail/:trackID/:tab_id`
 
 **Ignition Designer Path:** `Providers/Detail/Provider_Detail`
 
