@@ -9,7 +9,6 @@ Path: `url /data/perspective/client/RITI/`
 
 * [Overview Welcome](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-welcome)
 
-
 * [Overview Hope U](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-hope-u)
 
 * [Overview Residential](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-residential)
@@ -22,15 +21,15 @@ Path: `url /data/perspective/client/RITI/`
 
 The Overview page is accessible via the Overview then Overview button in the left sidebar menu. It provides access to Welcome Page and KPI.
 
-Path: /data/perspective/client/RITI/
+**Path:** `/data/perspective/client/RITI/`
 
-Ignition Designer Path: Overview/Dashboard/Overview_Dashboard
+**Ignition Designer Path:** `Overview/Dashboard/Overview_Dashboard`
 
-Main Functions:
+**Main Functions:**
 
-View Welcome Page
+* View Welcome Page
 
-See Overview KPI 
+* See Overview KPI 
 
 ***
 ## Overview Hope U
@@ -39,28 +38,27 @@ See Overview KPI
 
 This Overview Hope U page is accessible via the Overview then Overview button in the left sidebar menu and then via Hope U tab.
 
-URL/Path: /data/perspective/client/RITI/
+**Path:** `/data/perspective/client/RITI/`
 
-Ignition Designer Path: Overview/Dashboard/Components/Tabs/Dashboard_HopeU
+**Ignition Designer Path:** `Overview/Dashboard/Components/Tabs/Dashboard_HopeU`
 
-Main Functions:
+**Main Functions:**
 
-Search through Hope U Dashboard. Tracking and managing daily operations and services
+* Search through Hope U Dashboard. Tracking and managing daily operations and services
 
 <img width="425" alt="Знімок екрана 2025-04-04 о 09 29 43" src="https://github.com/user-attachments/assets/56e162cd-0e6f-4132-82a5-b46db4c34037" />
 
-Download PDF and Excel format of table
+* Download PDF and Excel format of table
 
 <img width="64" alt="Знімок екрана 2025-04-03 о 22 01 47" src="https://github.com/user-attachments/assets/6078da7e-7fff-4c12-8ae1-88571a42823c" />
 
-Edit existing HopeU 
+* Edit existing HopeU 
 
 <img width="523" alt="Знімок екрана 2025-04-04 о 09 30 07" src="https://github.com/user-attachments/assets/552b403f-7a31-43af-9ae7-695e6979eb2f" />
 
-Database:
+**Database:**
 
-Tables accessed by the view: `participant.HopeUDashboard`
-
+* **Tables accessed by the view:** `participant.HopeUDashboard`
 
 ***
 
@@ -70,27 +68,27 @@ Tables accessed by the view: `participant.HopeUDashboard`
 
 This Overview Hope U page is accessible via the Overview then Overview button in the left sidebar menu and then via Hope U tab.
 
-URL/Path: `/data/perspective/client/RITI/`
+**Path:** `/data/perspective/client/RITI/`
 
-Ignition Designer Path: Overview/Dashboard/Components/Tabs/Dashboard_HopeU
+**Ignition Designer Path:** `Overview/Dashboard/Components/Tabs/Dashboard_HopeU`
 
-Main Functions:
+**Main Functions:**
 
-Search through Hope U Dashboard. Tracking and managing daily operations and services
+* Search through Hope U Dashboard. Tracking and managing daily operations and services
 
 <img width="200" alt="Знімок екрана 2025-04-04 о 09 36 18 (1)" src="https://github.com/user-attachments/assets/6339e531-d249-4206-953f-29c5eabebce1" />
 
-Download PDF and Excel format of table
+* Download PDF and Excel format of table
 
 <img width="64" alt="Знімок екрана 2025-04-03 о 22 01 47 (1)" src="https://github.com/user-attachments/assets/c0c8c05b-76e2-45a7-ad2c-2bcaa113ab59" />
 
-Edit existing HopeU 
+* Edit existing HopeU 
 
 <img width="439" alt="Знімок екрана 2025-04-04 о 09 37 36 (1)" src="https://github.com/user-attachments/assets/3c125529-7b54-4fa2-9f91-59cd5e0aa2c8" />
 
-Database:
+**Database:**
 
-Tables accessed by the view: `participant.HopeUDashboard`
+* **Tables accessed by the view:** `participant.HopeUDashboard`
 
 ***
 ***
@@ -102,241 +100,272 @@ Tables accessed by the view: `participant.HopeUDashboard`
 
 The Participant page is accessible via the Participant button in the left sidebar menu. It provides access to various sections for creating, managing, and viewing participant-related information.
 
-Path url: `/data/perspective/client/RITI/Participants`
+**Path url:** `/data/perspective/client/RITI/Participants`
 
 **Available Tabs and Data Sources:**
 
-* 1 TODO
+* [Partitipant - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#partitipant---overview)
 
-* 2
+* [Participants - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---referrals)
 
-* 3
+* [Participants - Case Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---case-notes)
 
-* 4
+* [Participant - Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---services)
 
-* 5
+* [Participants - Drug Screen](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---drug-screen)
 
+* [Participants - Incidents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---incidents)
+
+* [Participant - Suspensions](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---suspensions)
+
+* [Participant - Task](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---task)
+
+* [Participants - Assignments](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---assignments)
+
+* [Participants - Batch Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---batch-services)
+
+* [Pticipants - Batch Program](https://github.com/OpenHMSHub/Documentation/wiki/RITI#pticipants---batch-program)
+
+* [Participants - Campus Store](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---campus-store)
+
+* [Participant - Storage Bins](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---storage-bins)
+
+* [Participants - Medications](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---medications)
+
+* [Participants - Detail - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---activity)
+
+* [Participants - Detail - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---registration)
+
+* [Participants - Detail - Case Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---case-notes)
+
+* [Participants - Detail - Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---services)
+
+* [Participants - Detail - Incidents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---incidents)
 
 ***
 
-## Partitipant Overview
+## Partitipant - Overview
 
 ![image](https://github.com/user-attachments/assets/fc337ed6-76e8-4331-a4ba-2691a2d35feb)
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu. It provides access to Partitipant Dashboard, Create and Read Operations with Partitipants
 
-Parth: `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/RITI/Participants`
 
-Ignition Designer Path: `Participants/Dashboard/Participant_Dashboard`
+**Ignition Designer Path:** `Participants/Dashboard/Participant_Dashboard`
 
-Main Functions:
+**Main Functions:**
 
-Create new Partitipants
+* Create new Partitipants
 
 ![image](https://github.com/user-attachments/assets/bc0034fa-fb89-40a2-a185-eedfccdcfbc3)
 ![image](https://github.com/user-attachments/assets/2b1f6429-ab7f-4008-835f-77b8f208cbd0)
 
-See Detail Information about Partitipants TODO link
+* See Detail Information about Partitipants TODO link
 
 ![image](https://github.com/user-attachments/assets/8b5c01d8-9686-4f99-86a8-3db17cfcf4f1)
 
-Search through all Partitipants
+* Search through all Partitipants
 
 ![image](https://github.com/user-attachments/assets/2a58365a-c938-4eda-b2b9-1463ad0ba1cf)
 
+**Database** 
 
-Database 
+* **Tables accessed by the view:** `humans.Human; participant.Participant`
 
-Tables accessed by the view: `humans.Human; participant.Participant`
+* **Stored procedures or named queries:**
 
-Stored procedures or named queries: 
+* 1. `“Participants/Dashboard/ParticipantsDashboardSelect”`
 
-`“Participants/Dashboard/ParticipantsDashboardSelect”`
+* 2. `"Participants/Registration/Insert New Human"`
 
-`"Participants/Registration/Insert New Human"`
-
-`"Participants/Registration/InsertNewParticipant"`
-
-Available Tabs 
-
-* Participants - Referrals TODO
-
-* Participants - Case Notes
-
-* Participant - Services
-
-* Participants - Drug Screen 
-
-* Participants - Incidents 
+* 3. `"Participants/Registration/InsertNewParticipant"`
 
 ***
 
 ## Participants - Referrals
 
 ![image](https://github.com/user-attachments/assets/52967730-ea18-49dc-aaed-4159be780232)
+
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Referrals tab. It provides access to lists of all referrals from participants, along with related statistics
 
-Parth: `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/RITI/Participants`
 
-Ignition Designer Path: `Participants/Referrals/Dashboard/Main/Dashboard_Referrals`
+**Ignition Designer Path:** `Participants/Referrals/Dashboard/Main/Dashboard_Referrals`
 
-Main Functions:
+**Main Functions:**
 
-See Information about Referral
+* See Information about Referral
 
-Search through all Partitipants
+* Search through all Partitipants
 
 ![image](https://github.com/user-attachments/assets/c57de8d6-891b-4fbc-bc9f-b2933aa63ef8)
  
-Database 
+**Database**
 
-Tables accessed by the view: `participant.ReferralDashboard`
+* **Tables accessed by the view:**
 
-Stored procedures or named queries: 
+* 1. `participant.ReferralDashboard`
 
-`"Participants/Referrals/ReferralsDashboardSelect"`
+* **Stored procedures or named queries:**
+
+* 1. `"Participants/Referrals/ReferralsDashboardSelect"`
 
 ***
 
 ## Participants - Case Notes
 
 ![image](https://github.com/user-attachments/assets/e02e7af0-9b95-448f-9306-dab589b72f57)
+
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Case Notes tab. It provides access all CRUD operations with Case Notes records.
 
-Parth: `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/RITI/Participants`
 
-Ignition Designer Path: `Participants/Case Notes/Dashboard/Main/Dashboard_Case_Notes`
+**Ignition Designer Path:** `Participants/Case Notes/Dashboard/Main/Dashboard_Case_Notes`
 
-Main Functions:
+**Main Functions:**
 
-See All case notes
+* See All case notes
 
 ![image](https://github.com/user-attachments/assets/0ed4be9f-ebcc-42e0-adfd-1567e96b00ba)
-Search through all Case Notes
+
+* Search through all Case Notes
 
 ![image](https://github.com/user-attachments/assets/fea795ba-52f2-4910-ac13-9985e9b7c9d9)
-Create new Case Note 
+
+* Create new Case Note
 
 ![image](https://github.com/user-attachments/assets/65e9487c-1d37-4c34-a22a-ddfc319c37a9)
-Update/Delete Case Note
 
-![image](https://github.com/user-attachments/assets/119d5a55-e868-40a1-9ec2-f5643f8ca516)
-Database
+**Update/Delete Case Note**
 
-Tables accessed by the view: participant.CaseNotes
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** `participant.CaseNotes`
 
-`"Participants/CaseNotes/CaseNotesDashboardSelect"`
+**Stored procedures or named queries:**
 
-`"Participants/CaseNotes/CaseNotesDetailInsert"`
+* 1. `"Participants/CaseNotes/CaseNotesDashboardSelect"`
 
-`"Participants/Services/ServicesDetailCaseNoteDelete"`
+* 2. `"Participants/CaseNotes/CaseNotesDetailInsert"`
+
+* 3. `"Participants/Services/ServicesDetailCaseNoteDelete"`
 
 ***
 
 ## Participant - Services
 
 ![image](https://github.com/user-attachments/assets/5dcbd009-7790-438c-a12e-baed0ecd3bea)
+
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Services tab. Provides access to all services applied to participants.
 
-Parth: `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/RITI/Participants`
 
-Ignition Designer Path: `Participants/Services/Dashboard/Main/Dashboard_Services`
+**Ignition Designer Path:** `Participants/Services/Dashboard/Main/Dashboard_Services`
 
-Main Functions:
+**Main Functions:**
 
-See All Services
+* See All Services
 
-Search through all Services
+* Search through all Services
 
 ![image](https://github.com/user-attachments/assets/446c7b74-998a-41a1-a5ae-27a62d8e4b6a)
-Database
 
-Tables accessed by the view:  participant.Services
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:**  `participant.Services`
 
-`"Participants/Services/ServicesDashboardSelect"`
+* Stored procedures or named queries:
+
+* 1. `"Participants/Services/ServicesDashboardSelect"`
 
 ***
 
 ## Participants - Drug Screen
 
 ![image](https://github.com/user-attachments/assets/b2884a98-51a4-479a-920c-736fcc40b04a)
+
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Drug Screen tab. It provides access to lists of all drug screen records from participants, along with related statistics
 
-Parth: `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/RITI/Participants"`
 
-Ignition Designer Path: `Participants/Drug Screen/Dashboard/Main/Dashboard_Drug_Screen`
+**Ignition Designer Path:** `Participants/Drug Screen/Dashboard/Main/Dashboard_Drug_Screen`
 
-Main Functions:
+**Main Functions:**
 
-See Information about Drug Screen
+* See Information about Drug Screen
 
-Search through all Drug Screen
+* Search through all Drug Screen
 
 ![image](https://github.com/user-attachments/assets/556f7a0b-f392-40f6-b5fb-6c254414daa0)
  
-Database
+**Database**
 
-Tables accessed by the view: participant.DrugScreenLog
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `participant.DrugScreenLog`
 
-`"Participants/DrugScreen/DrugScreenDetailSelect"`
+* **Stored procedures or named queries:**
+
+* 1. `"Participants/DrugScreen/DrugScreenDetailSelect"`
 
 ***
 
 ## Participants - Incidents
 
 ![image](https://github.com/user-attachments/assets/250114a3-0e95-4048-821a-2451de97f466)
+
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Incidents tab. It provides access to see all Incedents records
 
-Parth: `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/RITI/Participants"`
 
-Ignition Designer Path: `Participants/Incidents/Dashboard/Main/Dashboard_Incidents`
+**Ignition Designer Path:** `Participants/Incidents/Dashboard/Main/Dashboard_Incidents`
 
-Main Functions:
+**Main Functions:**
 
-See All Incidents 
+* See All Incidents 
 
-Search through all Incidents
+* Search through all Incidents
 
-Database
+**Database**
 
-Tables accessed by the view: participant.IncidentDashboard
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `participant.IncidentDashboard`
 
-`"Participants/Incidents/IncidentDetailSelect"`
+* **Stored procedures or named queries:**
+
+* 1. `"Participants/Incidents/IncidentDetailSelect"`
 
 ***
 
 ## Participant - Suspensions
 
 ![image](https://github.com/user-attachments/assets/d92085d0-0e1f-46fc-800c-d382112c6163)
+
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Suspensions tab. Provides access to see all Suspensions records
 
-Parth: `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/RITI/Participants"`
 
-Ignition Designer Path: `Participants/Suspensions/Dashboard/Main/Dashboard_Suspensions`
+**Ignition Designer Path:** `Participants/Suspensions/Dashboard/Main/Dashboard_Suspensions`
 
-Main Functions:
+**Main Functions:**
 
-See All Services
+* See All Services
 
-Search through all Services
+* Search through all Services
 
 ![image](https://github.com/user-attachments/assets/e306868b-884b-4450-805a-91fbaec3d30e)
 
-Database
+**Database**
 
-Tables accessed by the view:  participant.Suspensions
+* **Tables accessed by the view:**  
 
-Stored procedures or named queries:
+* 1. `participant.Suspensions`
 
-`"Participants/Suspensions/SuspensionDashboardSelect"`
+* **Stored procedures or named queries:**
+
+* 1. `"Participants/Suspensions/SuspensionDashboardSelect"`
 
 ***
 
@@ -346,29 +375,31 @@ Stored procedures or named queries:
 
 The Taskpage is accessible via the Task button in the left sidebar menu. It provides access to Create, Update and Read Operations about Tasks
 
-Parth: `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/RITI/Participants"`
 
-Ignition Designer Path: `Participants/Tasks/Dashboard/Main/Dashboard_Task`
+**Ignition Designer Path:** `Participants/Tasks/Dashboard/Main/Dashboard_Task`
 
-Main Functions:
+M**ain Functions:**
 
-Create new / Update task
+* Create new / Update task
 
 ![image](https://github.com/user-attachments/assets/4001a923-9c59-4d0f-bd0b-f3cd1e90c73f)
  
-See Information about Task
+* See Information about Task
 
-Search through all Task
+* Search through all Task
 
-Database
+**Database**
 
-Tables accessed by the view: `participant.Tasks`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `participant.Tasks`
 
-`Participants/Tasks/Dashboard/Main/Edit/TaskDashboardEdit/root/root Actions/button_update onClick Event`
+* **Stored procedures or named queries:**
 
-`"Participants/Tasks/Participant_Tasks"`
+* 1. `Participants/Tasks/Dashboard/Main/Edit/TaskDashboardEdit/root/root Actions/button_update onClick Event`
+
+* 2. `"Participants/Tasks/Participant_Tasks"`
 
 ***
 
@@ -378,25 +409,29 @@ Stored procedures or named queries:
 
 The Assignments page is accessible via the Participant then Assignments button in the left sidebar menu. It provides access to Assignments Dashboard.
 
-Parth: `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/RITI/Participants"`
 
-Ignition Designer Path: `(RITI) Participants/Assignments/Dashboard/Dashboard_Assignments`
+**Ignition Designer Path:** `(RITI) Participants/Assignments/Dashboard/Dashboard_Assignments`
 
-Main Functions:
+**Main Functions:**
 
-Create new Assignment
+* Create new Assignment
 
-Search through all Assignment 
+* Search through all Assignment 
 
-Database
+**Database**
 
-Tables accessed by the view: `humans.Human; participant.Participant`
+* **Tables accessed by the view:**
 
-Stored procedures or named queries:
+* 1. `humans.Human;`
 
-"Participants/Assignments/GetParticipantsList"
+* 2. `participant.Participant`
 
-"Participants/Assignments/GetStaff"
+**Stored procedures or named queries:**
+
+* 1. "Participants/Assignments/GetParticipantsList"
+
+* 2. "Participants/Assignments/GetStaff"
 
 ***
 
@@ -406,31 +441,35 @@ Stored procedures or named queries:
 
 The  Batch Services page is accessible via the Batch Services  then Overview button in the left sidebar menu. This page allows users to assign services to multiple batch participants simultaneously.
 
-Parth: `"/data/perspective/client/RITI/Participants/Batch_Services"`
+**Path:** `"/data/perspective/client/RITI/Participants/Batch_Services"`
 
-Ignition Designer Path: `(RITI) Participants/Batch/Participant_Batch_Services`
+**Ignition Designer Path:** (RITI) `Participants/Batch/Participant_Batch_Services`
 
-Main Functions:
+**Main Functions:**
 
-Choose one or many Participants
+* Choose one or many Participants
 
 ![image](https://github.com/user-attachments/assets/9f7a90f1-41ea-4fa5-9e50-91b484ed57aa)
  
-Configure Service for selected Participants
+* Configure Service for selected Participants
 
 ![image](https://github.com/user-attachments/assets/70e23464-8e84-4012-bb3f-7519e1aca86b)
  
-Database
+**Database**
 
-Tables accessed by the view: `humans.Human; participant.Participant`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `humans.Human;` 
 
-`“Participants/Dashboard/ParticipantsDashboardSelect”`
+* 2. `participant.Participant`
 
-`"Participants/Registration/Insert New Human"`
+**Stored procedures or named queries:**
 
-`"Participants/Registration/InsertNewParticipant"`
+* 1. `“Participants/Dashboard/ParticipantsDashboardSelect”`
+
+* 2. `"Participants/Registration/Insert New Human"`
+
+* 3. `"Participants/Registration/InsertNewParticipant"`
 
 ***
 
@@ -440,30 +479,33 @@ Stored procedures or named queries:
 
 The  Batch Program page is accessible via the Participants then Batch Program  button in the left sidebar menu. This page allows users to assign programs to multiple batch participants simultaneously.
 
-Parth: `"/data/perspective/client/RITI/Participants/Batch_Programs"`
+**Path:** `"/data/perspective/client/RITI/Participants/Batch_Programs"`
 
-Ignition Designer Path: `(RITI) Participants/Batch_Program/Participant_Batch_Programs`
+**Ignition Designer Path:** `(RITI) Participants/Batch_Program/Participant_Batch_Programs`
 
-Main Functions:
+**Main Functions:**
 
- Choose one or many Participants
+* Choose one or many Participants
 
 ![image](https://github.com/user-attachments/assets/161c876f-708e-464c-aa68-da31f6e82f81)
  
-
-Configure Program for selected Participants
+* Configure Program for selected Participants
 
 ![image](https://github.com/user-attachments/assets/fcc3e79a-0a67-437c-82f1-627861b258f6)
  
-Database
+**Database**
 
-Tables accessed by the view: `humans.Human; participant.Participant`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `humans.Human;`
 
-`"Participants/Enrollments/AddSelectedEnrollments_BatchPrograms"`
+* 2. `participant.Participant`
 
-`"Participants/Storage Bins/FindMatches"`
+* **Stored procedures or named queries:**
+
+* 1. `"Participants/Enrollments/AddSelectedEnrollments_BatchPrograms"`
+
+* 2. `"Participants/Storage Bins/FindMatches"`
 
 ***
 
@@ -473,29 +515,35 @@ Stored procedures or named queries:
 
 The Campus Store page can be accessed by navigating to Participants and then selecting Campus Store from the left sidebar menu. This page provides access to managing internal system points, including awarding rewards and applying penalties.s
 
-Parth: `"/data/perspective/client/RITI/Participants/Campus_Store"`
+**Path:** `"/data/perspective/client/RITI/Participants/Campus_Store"`
 
-Ignition Designer Path:  `(RITI) Participants/Campus Store/Participant_Campus_Store`
+**Ignition Designer Path:** (RITI) `Participants/Campus Store/Participant_Campus_Store`
 
-Main Functions:
+**Main Functions:**
 
-Displays all participants, allows to chose one at the time 
+* Displays all participants, allows to chose one at the time 
 
-Enables adding or deducting points for the selected participant
+* Enables adding or deducting points for the selected participant
 
 ![image](https://github.com/user-attachments/assets/a1bba167-2ae2-4ee9-8868-142819161b7f)
-Displays the history of point transactions.
+
+* Displays the history of point transactions.
 
 ![image](https://github.com/user-attachments/assets/fd980ead-0654-45a4-b150-a2e32f680880)
-Database
 
-Tables accessed by the view: participant.Partitipant; store.CampusStore
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:**
 
-`"Participants/CampusStore/GetTransactionHistory"`
+* 1. `participant.Partitipant; `
 
-`"Participants/CampusStore/InsertTransaction"`
+* 2. `store.CampusStore;`
+
+* **Stored procedures or named queries:**
+
+* 1. `"Participants/CampusStore/GetTransactionHistory"`
+
+* 2. `"Participants/CampusStore/InsertTransaction"`
 
 ***
 
@@ -505,218 +553,250 @@ Stored procedures or named queries:
 
 The Storage Bins page can be accessed by navigating to Participants and then selecting Storage Bins from the left sidebar menu. This page allows assigning participants to one or more storage bins and displays up-to-date information about the bins.
 
-Parth: `"/data/perspective/client/RITI/Participants/Storage_Bins"`
+**Path:** `"/data/perspective/client/RITI/Participants/Storage_Bins"`
 
-Ignition Designer Path:  `(RITI) Participants/Storage Bins/Participant_Storage_Bins`
+**Ignition Designer Path:** (RITI) `Participants/Storage Bins/Participant_Storage_Bins`
 
-Main Functions:
+**Main Functions:**
 
-Displays all participants and allows selecting one at a time.
+* Displays all participants and allows selecting one at a time.
 
-Enables assigning a storage bin to the selected participant.
+* Enables assigning a storage bin to the selected participant.
 
 ![image](https://github.com/user-attachments/assets/df001058-fcd3-4f28-b2be-077580ab2dee)
-Allows editing bin information or unassigning a participant from a bin.
+
+* Allows editing bin information or unassigning a participant from a bin.
 
 ![image](https://github.com/user-attachments/assets/52a2f7e9-8c14-49b4-a045-9c4acc939854)
-Database
 
-Tables accessed by the view:` participant.Partitipant; participant.vwStorageBinsLogDetails; participant.StorageBinsXOptions`
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-`“Participants/Storage Bins/GetStorageBinStatus”`
+* 1. `participant.Partitipant;` 
 
-`“Participants/Storage Bins/GetAllXOptions“`
+* 2. `participant.vwStorageBinsLogDetails;` 
 
-`“Participants/Storage Bins/AssignBin“`
+* 3. `participant.StorageBinsXOptions;`
+
+* **Stored procedures or named queries:**
+
+* 1. `“Participants/Storage Bins/GetStorageBinStatus”`
+
+* 2. `“Participants/Storage Bins/GetAllXOptions“`
+
+* 3. `“Participants/Storage Bins/AssignBin“`
 
 ***
 
 ## Participants - Medications
 
 ![image](https://github.com/user-attachments/assets/c2a65798-4f95-4096-ba52-6244da22f6c7)
+
 The Medications page can be accessed by navigating to Participants and then selecting Medications from the left sidebar menu. This page allows assigning participants to one or more storage bins and displays up-to-date information about the bins.
 
-Parth: `"/data/perspective/client/RITI/Participants/Medications"`
+**Path**: `"/data/perspective/client/RITI/Participants/Medications"`
 
-Ignition Designer Path:  `(RITI) Participants/Medications/Participant_Medications`
+**Ignition Designer Path:** (RITI) `Participants/Medications/Participant_Medications`
 
-Main Functions:
+**Main Functions:**
 
-Add or remove medications in the database.
+* Add or remove medications in the database.
 
 ![image](https://github.com/user-attachments/assets/2c32a522-1026-4b64-9f7d-1e24e8eb0549)
-Assign medications to participants.
+
+* Assign medications to participants.
 
 ![image](https://github.com/user-attachments/assets/b2b2798d-0f5b-4374-a430-53688013270a)
-Track the history of prescribed medications.
+
+* Track the history of prescribed medications.
 
 ![image](https://github.com/user-attachments/assets/b3d593da-7137-4667-85b9-4dd5533c2e1e)
-Database
 
-Tables accessed by the view: `humans.Medications; `
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-`“Participants/Medications/FindMedications“`
+* 1. `humans.Medications;`
 
-`“Participants/Medications/AddMedication”`
+* **Stored procedures or named queries:**
 
-`“Participants/Medications/AssignBin“`
+* 1. `“Participants/Medications/FindMedications“`
+
+* 2. `“Participants/Medications/AddMedication”`
+
+* 3. `“Participants/Medications/AssignBin“`
 
 ***
 ### Participants - Detail - Activity
 
 ![image](https://github.com/user-attachments/assets/cdcaf63e-abef-4769-920d-64ba49f902a4)
+
 The Activity page can be accessed via the Activity tab button in the participant details. It provides general information about all the events and actions taken with the participant.
 
-Parth: `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
 
-Ignition Designer Path: `Participants/Activity/Tabs/ActivityFeed`
+**Ignition Designer Path:** `Participants/Activity/Tabs/ActivityFeed`
 
-Main Functions:
+**Main Functions:**
 
-Display all event and actions like: registration, Incident, Events
+* Display all event and actions like: registration, Incident, Events
 
-Database
+**Database**
 
-Tables accessed by the view: `humans.Human; partitipant.Participant;`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `humans.Human; `
 
-`“Participants/Activities/ActivityFeed”`
+* 2. `partitipant.Participant;`
+
+* **Stored procedures or named queries:**
+
+* 1. `“Participants/Activities/ActivityFeed”`
 
 ***
 
 ### Participants - Detail - Registration
 
-Open Screenshot 2025-04-03 203743-20250403-173743.png
-Screenshot 2025-04-03 203743-20250403-173743.png
+![image](https://github.com/user-attachments/assets/eebfef7b-bfba-4dd8-9424-67bb959f3d01)
+
 The Registration page is accessible via the Registration tab in the participant details. It allows viewing and editing the participant’s registration information.
 
-Parth: `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
 
-Ignition Designer Path: `(RITI)  Participants/Registration/Detail/RegistrationDetail`
+**Ignition Designer Path:** (RITI) `Participants/Registration/Detail/RegistrationDetail`
 
-Main Functions:
+**Main Functions:**
 
-Display all general information about Participant
+* Display all general information about Participant
 
-Save/Update information register information
+* Save/Update information register information
 
-Database
+**Database**
 
-Tables accessed by the view: humans.Human
+* **Tables accessed by the view:**
 
-Stored procedures or named queries:
+* 1. `humans.Human;`
 
-`"Participants/Registration/GetOrCreateFamily"`
+* **Stored procedures or named queries:**
 
-`"Participants/Personal/PersonalDetailUpdate"`
+* 1. `"Participants/Registration/GetOrCreateFamily"`
 
-`"Participants/Services/ServicesDetailInsert"`
+* 2. `"Participants/Personal/PersonalDetailUpdate"`
 
-`"Participants/Personal/ParticipantUpdate"`
+* 3. `"Participants/Services/ServicesDetailInsert"`
 
-`"Participants/Registration/InsertRegistrationLog"`
+* 4. `"Participants/Personal/ParticipantUpdate"`
+
+* 5. `"Participants/Registration/InsertRegistrationLog"`
 
 ***
 
 ### Participants - Detail - Case Notes
 
 ![image](https://github.com/user-attachments/assets/adb2f8b3-2cdc-4e6b-a869-092f89b2410b)
+
 The Case Notes page is accessible via the Case Notes tab in the participant details. It provides access to create, read, update, and delete case notes for the participant.
 
-Parth: `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
 
-Ignition Designer Path: `(RITI) Participants/Case Notes/Detail/Main/CaseNotesDetail`
+**Ignition Designer Path:** (RITI) `Participants/Case Notes/Detail/Main/CaseNotesDetail`
 
-Main Functions:
+**Main Functions:**
 
-Save/Update  Case Note
+* Save/Update  Case Note
 
-Delete Case Note
+* Delete Case Note
 
 ![image](https://github.com/user-attachments/assets/d98b7794-1f4c-46b2-be83-9daec9501491)
 
-Display history of existing records
+* Display history of existing records
 
-Database
+**Database**
 
-Tables accessed by the view:` participant.CaseNotes`
+* **Tables accessed by the view:**
 
-Stored procedures or named queries:
+* 1. `participant.CaseNotes`
 
-`"Participants/CaseNotes/CaseNotesDetailSelect"`
+* **Stored procedures or named queries:**
 
-`"Participants/CaseNotes/CaseNotesDetailInsert"`
+* 1. `"Participants/CaseNotes/CaseNotesDetailSelect"`
 
-`"Participants/CaseNotes/CaseNotesTypesDelete"`
+* 2. `"Participants/CaseNotes/CaseNotesDetailInsert"`
+
+* 3. `"Participants/CaseNotes/CaseNotesTypesDelete"`
 
 ***
 
 ### Participants - Detail - Services
 
 ![image](https://github.com/user-attachments/assets/1c0caab3-7c12-41ce-9c83-5546bb8d2e7e)
+
 The Services page is accessible via the Services tab in the participant details. It allows creating, reading, updating, and deleting records to assign the participant to a service.
 
-Parth: `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
 
-Ignition Designer Path: `(RITI) Participants/Services/Detail/Main/ServicesDetail`
+**Ignition Designer Path:** (RITI) `Participants/Services/Detail/Main/ServicesDetail`
 
-Main Functions:
+**Main Functions:**
 
-View the list of assigned services.
+* View the list of assigned services.
 
-Add a new service assignment.
+* Add a new service assignment.
 
-Edit details of an assigned service.
+* Edit details of an assigned service.
 
-Delete an selected record.
+* Delete an selected record.
 
 ![image](https://github.com/user-attachments/assets/b38f579c-e17c-46ba-bc71-6797df5fcf45)
-Database
 
-Tables accessed by the view: participant.services
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-`"Participants/Services/ServicesDetailSelect"`
+* 1. `participant.services;`
 
-`"Participants/Services/ServicesDetailInsert"`
+* **Stored procedures or named queries:**
 
-`"Participants/Enrollments/ParticipantAddSelectedEnrollments"`
+* 1. `"Participants/Services/ServicesDetailSelect"`
 
-`"Participants/Services/ServicesDetailUpdate"`
+* 2. `"Participants/Services/ServicesDetailInsert"`
+
+* 3. `"Participants/Enrollments/ParticipantAddSelectedEnrollments"`
+
+* 4. `"Participants/Services/ServicesDetailUpdate"`
 
 ***
 
 ### Participants - Detail - Incidents
 
 ![image](https://github.com/user-attachments/assets/901d2afb-bae9-4e8c-9c91-def4152f716e)
+
 The Incidents page is accessible via the Incidents tab in the participant details. It provides access to create, read, update, and delete incident records for the participant.
 
-Parth: `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
 
-Ignition Designer Path: `(RITI) Participants/Incidents/Detail/Main/IncidentsDetail`
+**Ignition Designer Path:** (RITI) `Participants/Incidents/Detail/Main/IncidentsDetail`
 
-Main Functions:
+**Main Functions:**
 
-Display all  Incedent record about participant
+* Display all  Incedent record about participant
 
-Save/Update/Delete Incedent record
+* Save/Update/Delete Incedent record
 
 ![image](https://github.com/user-attachments/assets/f279bffe-6ee4-4b28-a87e-6b061c1c6ee6)
-Database
 
-Tables accessed by the view: `participant.IncidentLog`
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:**
 
-`“Participants/Incidents/IncidentDetailSelect”`
+* 1. `participant.IncidentLog`
 
-`"Participants/Incidents/IncidentDetailInsert"`
+* **Stored procedures or named queries:**
+
+* 1. `“Participants/Incidents/IncidentDetailSelect”`
+
+* 1. `"Participants/Incidents/IncidentDetailInsert"`
 
 ***
 ***
@@ -725,123 +805,140 @@ Stored procedures or named queries:
 # Shelter
 
 ![image](https://github.com/user-attachments/assets/ee7a5522-c19d-496e-adfd-761cf66edbc4)
+
 The Shelter page is accessible via the Shelter button in the left sidebar menu. This page provides access to the list of existing shelters, waiting list, reservations, room availability, current residents, exit destination, schedule and room layout.
 
-Path url: `"/data/perspective/client/RITI/Shelter"`
+**Path url:** `"/data/perspective/client/RITI/Shelter"`
 
-Available Tabs and Data Sources: TODO links
+**Available Tabs and Data Sources:** 
 
-Shelter Overview
+[Shelter Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-overview)
 
-Shelter Overview
+[Shelter Waiting List](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-waitlist)
 
-Shelter Waiting List
+[Shelter Reservations](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-reservations)
 
-Shelter Reservations
+[Shelter Room Availability](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-room-availability)
 
-Shelter Room Availability
+[Shelter Current Residents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-current-residents)
 
-Shelter Current Residents
+[Shelter Exit Destination](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-exit-destination)
 
-Shelter Exit Destination
+[Shelter Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-schedule)
 
-Shelter Schedule
+[Shelter Room Layout](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-room-layout)
 
-Shelter Room Layout
+[Shelter Detail Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-activity)
+
+[Shelter Detail Current Residents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-current-residents)
+
+[Shelter Detail Room Layout](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-room-layout)
+
+[Shelter Detail Reservations](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-reservations)
 
 ***
 
 ## Shelter Overview
 
 ![image](https://github.com/user-attachments/assets/b0015693-8099-4635-b5a6-17f8e21e8278)
+
 This Shelter Overview page is accessible via the Shelter then Overview button in the left sidebar menu. It displays KPI’s, provides access to search through shelter dashboard and view detailed info about shelter.
 
-Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: `Shelter/Dashboard/Shelter_Dashboard`
+**Ignition Designer Path:** `Shelter/Dashboard/Shelter_Dashboard`
 
-Main Functions:
+**Main Functions:**
 
-Displays KPI’s about all shelters or selected one 
+* Displays KPI’s about all shelters or selected one 
 
-![image](https://github.com/user-attachments/assets/87d9bd50-1b37-45d2-8054-c9b3097ee344)
-Search through Shelter Overview Dashboard
+[image](https://github.com/user-attachments/assets/87d9bd50-1b37-45d2-8054-c9b3097ee344)
+
+* Search through Shelter Overview Dashboard
 
 ![image](https://github.com/user-attachments/assets/76b12047-d761-4bff-a733-4e2ce61ff63b)
-View detailed info about selected shelter 
+
+* View detailed info about selected shelter 
 
 ![image](https://github.com/user-attachments/assets/1497b1fd-98fd-43f1-8034-45d80a4e095c)
 
-Database:
+**Database:**
 
-Tables accessed by the view: `shelter.WaitListPrograms, shelter.WaitList, lodging.FacilityType, lodging.Facility, lodging.Room, lodging.Bed, interaction.Program, organization.Provider`
+* **Tables accessed by the view:** `shelter.WaitListPrograms, shelter.WaitList, lodging.FacilityType, lodging.Facility, lodging.Room, lodging.Bed, interaction.Program, organization.Provider`
 
 ***
 
 ## Shelter WaitList
 
 ![image](https://github.com/user-attachments/assets/35b1323e-92e8-4818-8b25-0066c6cf3185)
+
 This Shelter Waitlist page is accessible via the Shelter then Wait List button in the left sidebar menu. It displays Waiting List, provides access to view detailed info about participant.
 
-URL/Path: /data/perspective/client/RITI/Shelter/:tab_id
+**Path:** /data/perspective/client/RITI/Shelter/:tab_id
 
-Ignition Designer Path: Shelter/Waiting List/WaitListDetail
+**Ignition Designer Path:** Shelter/Waiting List/WaitListDetail
 
-Main Functions:
+**Main Functions:**
 
-Search through Waiting List 
+* Search through Waiting List 
 
-Provides access to view detailed info about participant 
+* Provides access to view detailed info about participant 
 
 ![image](https://github.com/user-attachments/assets/8ad46d7a-2d1c-4517-8e44-dae7a0776085)
-Tables accessed by the view: `shelter.WaitListPrograms, shelter.WaitList, participant.Participant`
+
+* **Tables accessed by the view:** `shelter.WaitListPrograms, shelter.WaitList, participant.Participant`
 
 ***
 
 ## Shelter Reservations
 
 ![image](https://github.com/user-attachments/assets/79cca1a6-7055-40eb-a96e-3e405e63f3d8)
+
 This Shelter Reservations page is accessible via the Shelter then Overview button in the left sidebar menu and then via Reservations tab. It displays Reservation Dashboard, provides access to reservation creation to all users, except volunteer.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: Shelter/Dashboard/Components/Tabs/Reservations_Shelter
+**Ignition Designer Path:** `Shelter/Dashboard/Components/Tabs/Reservations_Shelter`
 
-Main Functions:
+**Main Functions:**
 
-Search through Reservation Dashboard
+* Search through Reservation Dashboard
 
-Provides access to reservation creation.
+* Provides access to reservation creation.
 
 ![image](https://github.com/user-attachments/assets/cb574832-fbe8-4fdc-a565-31d390139e4a)
-Open search participant popup
+
+* Open search participant popup
 
 Database:
 
-Tables accessed by the view: `lodging.Reservation, lodging.Bed, participant.Participant`
+* **Tables accessed by the view:** `lodging.Reservation; lodging.Bed; participant.Participant;`
 
 ***
 
 ## Shelter Room Availability
 
 ![image](https://github.com/user-attachments/assets/cb8abc47-19a4-4a97-b8f6-5f4ad88d5f16)
+
 This Shelter Room Availability page is accessible via the Shelter then Overview button in the left sidebar menu and then via Room Availability tab. It displays R Dashboard, provides access to reservation creation to all users, except volunteer.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: `Shelter/Availabiliy/Availability_Main`
+**Ignition Designer Path:** `Shelter/Availabiliy/Availability_Main`
 
-Main Functions:
+**Main Functions:**
 
-View information about available rooms 
+* View information about available rooms 
 
 ![image](https://github.com/user-attachments/assets/3919bbad-df97-42d6-9332-eba651ea1631)
-See detailed info about Room 
+
+* See detailed info about Room 
 
 ![image](https://github.com/user-attachments/assets/d16970e8-872f-4228-af4d-8a7ff984dc52)
-Database: 
 
-Tables accessed by the view: `lodging.Bed, lodging.Room, lodging.Facility, lodging.Reservation, lodging.BedLog`
+**Database:**
+
+* **Tables accessed by the view:** `lodging.Bed, lodging.Room, lodging.Facility, lodging.Reservation, lodging.BedLog`
 
 ***
 
@@ -851,86 +948,90 @@ Tables accessed by the view: `lodging.Bed, lodging.Room, lodging.Facility, lodgi
  
 This Shelter Current Residents page is accessible via the Shelter then Overview button in the left sidebar menu and then via Current Residents tab. It displays Current Residents Dashboard, provides access to resident check out and to download PDF and Excel format of table.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: `Shelter/Dashboard/Components/Tabs/CurrentResidents_Shelter`
+**Ignition Designer Path:** `Shelter/Dashboard/Components/Tabs/CurrentResidents_Shelter`
 
-Main Functions:
+**Main Functions:**
 
-Search through Current Residents
+* Search through Current Residents
 
-Check out Residents
+* Check out Residents
 
 ![image](https://github.com/user-attachments/assets/2e6592a6-ac09-4597-b185-c7ebebacdd07)
 ![image](https://github.com/user-attachments/assets/0ff7c12f-d245-4d8c-93a5-92a02d937da6)
  
-Download Excel and PDF format of table
+* Download Excel and PDF format of table
 
-Database:` lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility, participant.HistoryDashboard, participant.Participant, humans.Human, lodging.ExitDestination`
+**Database:** ` lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility, participant.HistoryDashboard, participant.Participant, humans.Human, lodging.ExitDestination`
 
 ***
 
 ## Shelter Exit Destination
 
 ![image](https://github.com/user-attachments/assets/9d2adaa0-f789-4f44-a331-1e7aaf087659)
+
 This Shelter Exit Destination page is accessible via the Shelter then Overview button in the left sidebar menu and then via Exit Destination tab. It displays Exit Destination Dashboard, provides access to download PDF and Excel format of table.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: `Shelter/Dashboard/Components/Tabs/ExitDestination_Shelter`
+**Ignition Designer Path:** `Shelter/Dashboard/Components/Tabs/ExitDestination_Shelter`
 
-Main Functions:
+**Main Functions:**
 
-Search through Exit Destination Dashboard 
+* Search through Exit Destination Dashboard 
 
-Download Excel and PDF format of table
+* Download Excel and PDF format of table
 
-Database:
+**Database:**
 
-Tables accessed by the view:` lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility, participant.HistoryDashboard, interaction.Program, and organization.Provider`
+* Tables accessed by the view:` lodging.BedLog; lodging.Bed; lodging.Room; lodging.Facility; participant.HistoryDashboard; interaction.Program; and organization.Provider;`
 
 ***
 
 ## Shelter Schedule
 
 ![image](https://github.com/user-attachments/assets/8cd5d9bb-cdb4-4056-974e-a689d2d193a1)
+
 This Shelter Schedule page is accessible via the Shelter then Overview button in the left sidebar menu and then via Schedule tab. It displays Schedule Dashboard, provides access to view detailed info about selected bed.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: `Shelter/Schedule/Schedule_Main`
+**Ignition Designer Path:** `Shelter/Schedule/Schedule_Main`
 
-Main Functions:
+**Main Functions:**
 
-Search through Schedule Dashboard
+* Search through Schedule Dashboard
 
-View detailed info about selected bed
+* View detailed info about selected bed
 
 ![image](https://github.com/user-attachments/assets/744325a6-d897-4d77-bfa3-7566082e3d1d)
-Database:
 
-Tables accessed by the view: `lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility participant.HistoryDashboard, interaction.Program, organization.Provider, lodging.ExitDestination`
+**Database:**
+
+* **Tables accessed by the view:** `lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility participant.HistoryDashboard, interaction.Program, organization.Provider, lodging.ExitDestination`
 
 ***
 
 ## Shelter Room Layout
 
 ![image](https://github.com/user-attachments/assets/452cfe03-9b08-49e5-ac9e-a8af8b0cfcec)
+
 This Shelter Room Layout page is accessible via the Shelter then Overview button in the left sidebar menu and then via Shelter Room Layout tab. It displays Room Layout, provides access to download Room Layout in PDF format.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
 
-Ignition Designer Path: `Shelter/Room Layout/Room_Layout_Dashboard`
+**Ignition Designer Path:** `Shelter/Room Layout/Room_Layout_Dashboard`
 
-Main Functions:
+**Main Functions:**
 
-View Room Layout 
+* View Room Layout 
 
-Download Room Layout in PDF format
+* Download Room Layout in PDF format
 
 Database:
 
-Tables accessed by the view: lodging.RoomLayout
+* **Tables accessed by the view:** `lodging.RoomLayout`
 
 ***
 ***
@@ -941,85 +1042,89 @@ Tables accessed by the view: lodging.RoomLayout
 
 The Shelter Detail Activity page is accessible via the Shelter button in Dashboards, and then via the Activity tab. It displays detailed info about shelter, KPI’s, provides access to view check-in/check out activity.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+**Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
 
-Ignition Designer Path: `Shelter/Detail/Shelter_Detail`
+**Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
-Main Functions:
+**Main Functions:**
 
-View detailed shelter info
+* View detailed shelter info
 
-View shelter activity KPI
+* View shelter activity KPI
 
-Search through activity log
+* Search through activity log
 
 Database:
 
-Tables accessed by the view: `shelter.ActivityLog, shelter.Location, shelter.CongregationLog, lodging.Facility`
+* **Tables accessed by the view:** `shelter.ActivityLog, shelter.Location, shelter.CongregationLog, lodging.Facility`
 
 ***
 
 ### Shelter Detail Current Residents
 
 ![image](https://github.com/user-attachments/assets/6fde3ef4-da2c-4a11-a766-7b831d39d090)
+
 The Shelter Detail Current Residents page is accessible via the Shelter button in Dashboards, and then via the Current Residents tab. It displays shelter current residents dashboard and provides access to check-in/check-out features.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+**Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
 
-Ignition Designer Path: `Shelter/Detail/Shelter_Detail`
+**Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
-Main Functions:
+**Main Functions:**
 
-Search through shelter current residents dashboard
+* Search through shelter current residents dashboard
 
-Access to check-in/check-out features
+* Access to check-in/check-out features
 
 Database:
 
-Tables accessed by the view: `shelter.ActivityLog, shelter.Location, shelter.CongregationLog, lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility, participant.HistoryDashboard, participant.Participant, humans.Human, lodging.ExitDestination`
+* Tables accessed by the view: `shelter.ActivityLog, shelter.Location, shelter.CongregationLog, lodging.BedLog, lodging.Bed, lodging.Room, lodging.Facility, participant.HistoryDashboard, participant.Participant, humans.Human, lodging.ExitDestination`
 
 ***
 
 ### Shelter Detail Room Layout
 
 ![image](https://github.com/user-attachments/assets/6a762203-74a5-4447-8570-b10d130c1b5a)
+
 The Shelter Detail Room Layout page is accessible via the Shelter button in Dashboards, and then via the Room Layout tab. It displays detailed info about shelter room layout.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+**Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
 
-Ignition Designer Path: `Shelter/Detail/Shelter_Detail`
+**Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
-Main Functions:
+**Main Functions:**
 
-View shelter room layout
+* View shelter room layout
 
 Database:
 
-Tables accessed by the view: `shelter.ActivityLog, shelter.Location, shelter.CongregationLog, lodging.Facility`
+* **Tables accessed by the view:** `shelter.ActivityLog, shelter.Location, shelter.CongregationLog, lodging.Facility`
 
 ***
 
 ### Shelter Detail Reservations
 
 ![image](https://github.com/user-attachments/assets/0f1b35bb-de84-4b0e-aedb-1a93b69340eb)
+
 The Shelter Detail Current Residents page is accessible via the Shelter button in Dashboards, and then via the Current Residents tab. It displays shelter reservations dashboard and provides access to reservation features.
 
-URL/Path: `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+* **Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
 
-Ignition Designer Path: `Shelter/Detail/Shelter_Detail`
+**Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
-Main Functions:
+**Main Functions:**
 
-Search through reservations dashboard
+* Search through reservations dashboard
 
-Provides access to create new reservation to all users, except volunteer
+* Provides access to create new reservation to all users, except volunteer
 
 ![image](https://github.com/user-attachments/assets/4bb871f6-e20c-429c-9bb0-458694efe711)
-Open search participant popup
 
-Database:
+* Open search participant popup
 
-Tables accessed by the view: `lodging.Reservation, lodging.Bed, participant.Participant`
+**Database:**
+
+* **Tables accessed by the view:** `lodging.Reservation, lodging.Bed, participant.Participant`
 
 ***
 ***
@@ -1029,27 +1134,45 @@ Tables accessed by the view: `lodging.Reservation, lodging.Bed, participant.Part
 
 The Winter Shelter page is accessible to all users except volunteers. It is located in the right sidebar and provides centralized access to all Winter Shelter features.
 
-Url: `data/perspective/client/RITI/WinterShelter`
+**Url:** `data/perspective/client/RITI/WinterShelter`
 
-Available Tabs and Data Sources: TODO
+Available Tabs and Data Sources:
 
-[Overview
+[Winter Shelter - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---overview)
 
-[Sсhedule
+[Winter Shelter - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---schedule)
 
-[Attendance
+[Winter Shelter - Attendance](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---attendance)
 
-[Registration
+[Winter Shelter - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---registration)
 
-[Congregations
+[Winter Shelter - Congregation](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---congregation)
 
-[Tasks
+[Winter Shelter - Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---notes)
 
-[Notes
+[Winter Shelter - Forecast](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---forecast)
 
-[Support
+[Winter Shelter - Support](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---support)
 
-[Forecast
+[Winter Shelter Details](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details)
+
+[Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
+
+[Winter Shelter Details - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---registration)
+
+[Winter Shelter Details - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---schedule)
+
+[Winter Shelter Details - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---volunteers)
+
+[Winter Shelter Details - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---referrals)
+
+[Winter Shelter Details - Support](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---support)
+
+[Winter Shelter Details - Tasks](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---tasks)
+
+[Winter Shelter Details - Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---notes)
+
+[Winter Shelter Details - FAQ](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---faq)
 
 ***
 
@@ -1059,31 +1182,31 @@ Available Tabs and Data Sources: TODO
 
 The Overview tab provides comprehensive information about all congregations, including the total number of unique attendees, the number of available seats, and ticket details.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Overview`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Overview`
 
-Main Functions:
+**Main Functions:**
 
-downloading the report called WinterShelter_Overview_ScheduledVsCheckedIn
+* downloading the report called WinterShelter_Overview_ScheduledVsCheckedIn
 
-downloading the report called WinterShelter_Overview_Total Beds
+* downloading the report called WinterShelter_Overview_Total Beds
 
-downloading the report called WinterShelter_Overview_CancelationAndAdditions
+* downloading the report called WinterShelter_Overview_CancelationAndAdditions
 
-downloading the report called WinterShelter_Overview_RegistrationVsActual
+* downloading the report called WinterShelter_Overview_RegistrationVsActual
 
-downloading the report called WinterShelter_Overview_TopCongregations
+* downloading the report called WinterShelter_Overview_TopCongregations
 
-downloading the report called WinterShelter_Overview_CongregationTrends
+* downloading the report called WinterShelter_Overview_CongregationTrends
 
-open Nightly Tickets popup
+* open Nightly Tickets popup
 
-open data/perspective/client/RITI/WinterShelter/cancelationsAdditions page
+* open data/perspective/client/RITI/WinterShelter/cancelationsAdditions page
 
-open Registration tab
+* open Registration tab
 
 ***
 
@@ -1093,28 +1216,29 @@ open Registration tab
 
 The Schedule tab enables administrators, WS Managers, and WS Support Coordinators to oversee and manage the entire Winter Shelter program efficiently. It provides tools for tracking attendance, managing registrations, assigning tasks, and monitoring daily operations through the serve calendar. 
 
-Page Overview:
+**Page Overview:**
 
-Parth: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Schedule`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Schedule`
 
-Main Functions:
+**Main Functions:**
 
-downloading the report called WinterShelter_Overview_ScheduledVsCheckedIn
+* downloading the report called WinterShelter_Overview_ScheduledVsCheckedIn
 
-Main Functions:
+**Main Functions:**
 
-creates a new congregation for the current night
+* creates a new congregation for the current night
 
-close the docked window named AddCongregationToSchedule.
+* close the docked window named AddCongregationToSchedule.
 
 ![image](https://github.com/user-attachments/assets/fdb7dd7b-d7e6-4b62-a36f-5dcd396fcf78)
-provides the adding a congregation for one night
 
-clears user interface settings and variables
+* provides the adding a congregation for one night
 
-add a selected participant to a specific operation or process
+* clears user interface settings and variables
+
+* add a selected participant to a specific operation or process
 
 ***
 
@@ -1124,18 +1248,19 @@ add a selected participant to a specific operation or process
 
 Attendance tab displays a table with information about active meetings and participants for the Administrator, WS Manager, and WS Support Coordinator.
 
-Page Overview:
+**Page Overview:**
 
-Path: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Attendance`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Attendance`
 
-Main Functions:
+**Main Functions:**
 
-downloading the report called WinterShelter_attendance
+* downloading the report called WinterShelter_attendance
 
 ![image](https://github.com/user-attachments/assets/1bbbe6aa-10e1-4069-be8b-25d219e075fe)
-Components and UI Elements
+
+* Components and UI Elements
 
 ## Winter Shelter - Registration
 
@@ -1143,20 +1268,21 @@ Components and UI Elements
 
 The registration tab gives administrator, WS Manager and WS Support Coordinator the ability to create new registration and view those of other users.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Registrations_Remove`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Registrations_Remove`
 
-Main Functions:
+**Main Functions:**
 
-open docked window
+* open docked window
 
 ![image](https://github.com/user-attachments/assets/7f8971fb-5d19-4993-95f1-2451f1ab11a3)
-close the docked window
 
-creates a new registration
+* close the docked window
+
+* creates a new registration
 
 ![image](https://github.com/user-attachments/assets/3076b56a-4169-41a1-9c9f-49025ab69c9b)
 
@@ -1168,24 +1294,25 @@ creates a new registration
 
 The congregation tab gives administrator, WS Manager and WS Support Coordinator the ability to create new congregations and view those of other users.
 
-Page Overview:
+**Page Overview:**
 
-Path: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Congregations_Remove`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Congregations_Remove`
 
-Main Functions:
+**Main Functions:**
 
-open docked window
+* open docked window
 
 ![image](https://github.com/user-attachments/assets/c79a33ce-f745-4a23-9797-ea6f4bd46b21)
-close the docked window
 
-creates a new congregation
+* close the docked window
 
-open docked window
+* creates a new congregation
 
-open /data/perspective/client/RITI/WinterShelter/Congregations/Detail page ( TODO link )
+* open docked window
+
+* open /data/perspective/client/RITI/WinterShelter/Congregations/Detail page [Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
 
 ![image](https://github.com/user-attachments/assets/9016b9aa-8c2a-471b-99ed-419fc34544cc)
 
@@ -1197,21 +1324,21 @@ Winter Shelter - Tasks
 
 The tasks tab gives administrator, WS Manager and WS Support Coordinator ability to create new task.
 
-Page Overview:
+**Page Overview:**
 
-Path: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Tasks`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Tasks`
 
-Main Functions:
+**Main Functions:**
 
-clears user interface settings and variables 
+* clears user interface settings and variables 
 
-creates a new task
+* creates a new task
 
-delete a selected task
+* delete a selected task
 
-open Search Participant popup
+* open Search Participant popup
 
 ***
 
@@ -1221,21 +1348,21 @@ open Search Participant popup
 
 The notes tab allows administrators to create and manage notes, while other users can view them. It provides various options to select parameters and includes a button to confirm actions.
 
-Page Overview:
+**Page Overview:**
 
-Path: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: ``WinterShelter/Notes/Dashboard_Notes
+**Ignition Designer Path:** ``WinterShelter/Notes/Dashboard_Notes
 
-Main Functions:
+**Main Functions:**
 
-clears user interface settings and variables
+* clears user interface settings and variables
 
-creates a new note
+* creates a new note
 
-open docked window
+* open docked window
 
-open /data/perspective/client/RITI/WinterShelter/Congregations/Detail page
+* open /data/perspective/client/RITI/WinterShelter/Congregations/Detail [Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
 
 ![image](https://github.com/user-attachments/assets/998d2559-a128-442e-acf4-e0d776770c49)
 
@@ -1247,15 +1374,15 @@ open /data/perspective/client/RITI/WinterShelter/Congregations/Detail page
 
 The forecast tab shows the forecasts to the administrator, WS Manager, and WS Support Coordinator.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Forecast`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Forecast`
 
-Main Functions:
+**Main Functions:**
 
-downloading the report called winterShelter_schedule_for
+* downloading the report called winterShelter_schedule_for
 
 ![image](https://github.com/user-attachments/assets/d7c24e13-143b-460a-b4d6-bf6938f8e0a7)
 
@@ -1267,19 +1394,19 @@ downloading the report called winterShelter_schedule_for
 
 The Support tab enables the creation of new tickets for the administrator, WS Manager, and WS Support Coordinator.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `"/data/perspective/client/WinterShelterPortal"`
+**Path:** `"/data/perspective/client/WinterShelterPortal"`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Support`
+**Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Support`
 
-Main Functions:
+**Main Functions:**
 
-clears user interface settings and variables
+* clears user interface settings and variables
 
-creates a new ticket
+* creates a new ticket
 
-delete a selected ticket
+* delete a selected ticket
 
 ***
 ***
@@ -1288,27 +1415,27 @@ delete a selected ticket
 
 The Winter Shelter Details page is accessible to all users except volunteers. To open it, users must double-click a specific entry in the Congregation tab. This page provides centralized access to all information related to the Winter Shelter.
 
-Url: `"/data/perspective/client/RITI/WinterShelter/Congregations/Detail/0/Congregations"`
+**Url:** `"/data/perspective/client/RITI/WinterShelter/Congregations/Detail/0/Congregations"`
 
-Available Tabs and Data Sources: TODO 
+Available Tabs and Data Sources:
 
-[Activity
+[Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
 
-[Registration
+[Winter Shelter Details - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---registration)
 
-[Schedule
+[Winter Shelter Details - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---schedule)
 
-[Volunteers
+[Winter Shelter Details - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---volunteers)
 
-[Referrals
+[Winter Shelter Details - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---referrals)
 
-[Support
+[Winter Shelter Details - Support](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---support)
 
-[Task
+[Winter Shelter Details - Tasks](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---tasks)
 
-[Notes
+[Winter Shelter Details - Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---notes)
 
-[FAQ
+[Winter Shelter Details - FAQ](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---faq)
 
 *** 
 
@@ -1318,11 +1445,11 @@ Available Tabs and Data Sources: TODO
 
 The Activity tab provides users with the ability to view and filter the most recent congregation activities by time period and activity type.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `"/data/perspective/client/RITI/WinterShelter/Congregations/Detail"`
+**Path:** `"/data/perspective/client/RITI/WinterShelter/Congregations/Detail"`
 
-Ignition Designer Path: `WinterShelterGlobal/Detail/Tabs/Detail_ActivityRemove`
+**Ignition Designer Path:** `WinterShelterGlobal/Detail/Tabs/Detail_ActivityRemove`
 
 ***
 
@@ -1332,33 +1459,33 @@ Ignition Designer Path: `WinterShelterGlobal/Detail/Tabs/Detail_ActivityRemove`
 
 The Registration tab provides the administrator with a way to record new fee information through a five-step process.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: `WinterShelterGlobal/Registration/Detail/RegistrationDetail`
+**Ignition Designer Path:** `WinterShelterGlobal/Registration/Detail/RegistrationDetail`
 
-Main Functions:
+**Main Functions:**
 
-changes the custom parameter addSeason to true
+* changes the custom parameter addSeason to true
 
 ![image](https://github.com/user-attachments/assets/302203da-3d4e-4c84-9e3f-030024f9387e)
- 
-changes the custom parameter viewPreviousSeasons to true
 
-opens a popup where you can enter new data to create
+* changes the custom parameter viewPreviousSeasons to true
 
-allows you to choose a coordinator from a list of existing candidates
+* opens a popup where you can enter new data to create
 
-processing the registration process, updating information about congregations
+* allows you to choose a coordinator from a list of existing candidates
 
-moving to the previous registration step
+* processing the registration process, updating information about congregations
 
-save new registration
+* moving to the previous registration step
 
-downloading the report called _Registration_Report.pdf
+* save new registration
 
-goes to schedule tab
+* downloading the report called _Registration_Report.pdf
+
+* goes to schedule tab
 
 ***
 
@@ -1368,11 +1495,11 @@ goes to schedule tab
 
 The Schedule tab gives the user access to the schedule for a specific congregation.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: `WinterShelterGlobal/Detail/Tabs/Detail_Schedule`
+**Ignition Designer Path:** `WinterShelterGlobal/Detail/Tabs/Detail_Schedule`
 
 ***
 
@@ -1382,15 +1509,15 @@ Ignition Designer Path: `WinterShelterGlobal/Detail/Tabs/Detail_Schedule`
 
 The Volunteers tab provides users with the ability to manage volunteer information for a specific gathering, including adding, updating, and searching for volunteers by name, phone number, or activity.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: `WinterShelter/Volunteers/Detail/Main/WinterShelterVolunteersDetail`
+**Ignition Designer Path:** `WinterShelter/Volunteers/Detail/Main/WinterShelterVolunteersDetail`
 
-Main Functions:
+**Main Functions:**
 
-update volunteer status (active/inactive) and notes.
+* update volunteer status (active/inactive) and notes.
 
 ***
 
@@ -1400,15 +1527,15 @@ update volunteer status (active/inactive) and notes.
 
 The Volunteers tab designed for convenient management of booking and service processes by all users.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: 
+**Ignition Designer Path:** 
 
-Main Functions:
+**Main Functions:**
 
-navigating to the participant details page.
+* navigating to the participant details page.
 
 ![image](https://github.com/user-attachments/assets/8a7b8605-2dfe-4db4-9e9b-3e51d4688022)
 
@@ -1420,19 +1547,19 @@ navigating to the participant details page.
 
 The Support tab enables administrators to manage and process shelter-related requests (tickets).
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: `WinterShelter/Support/Dashboard/Main/Dashboard_Support `
+**Ignition Designer Path:** `WinterShelter/Support/Dashboard/Main/Dashboard_Support `
 
-Main Functions:
+**Main Functions:**
 
-clears user interface settings and variables
+* clears user interface settings and variables
 
-creates a new ticket
+* creates a new ticket
 
-delete a selected ticket
+* delete a selected ticket
 
 ***
 
@@ -1442,19 +1569,19 @@ delete a selected ticket
 
 The Tasks tab displays a table of booking information for administrators, including customer details and statuses, with filtering and search functionality.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: `WinterShelter/Dashboard/Tabs/Dashboard_Tasks`
+I**gnition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Tasks`
 
-Main Functions:
+**Main Functions:**
 
-clears user interface settings and variables
+* clears user interface settings and variables
 
-creates a new task
+* creates a new task
 
-delete a selected task
+* delete a selected task
 
 ***
 
@@ -1464,15 +1591,15 @@ delete a selected task
 
 The Notes tab allows administrators to create notes, while other users can view them. It includes options to select parameters and a button to confirm actions.
 
-Main Functions:
+**Main Functions:**
 
-clears user interface settings and variables
+* clears user interface settings and variables
 
-creates a new note
- 
-updates the selected note
+* creates a new note
 
-delete the selected note
+* updates the selected note
+
+* delete the selected note
 
 ***
 
@@ -1482,15 +1609,15 @@ delete the selected note
 
 The FAQ tab offers responses to common questions and relevant contact information.
 
-Page Overview:
+**Page Overview:**
 
-Parth: `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
 
-Ignition Designer Path: `WinterShelterGlobal/Detail/Tabs/Detail_FAQ`
+**Ignition Designer Path:** `WinterShelterGlobal/Detail/Tabs/Detail_FAQ`
 
-Main Functions:
+**Main Functions:**
 
-download a report
+* download a report
 
 ![image](https://github.com/user-attachments/assets/0a4f57e3-1f8d-4107-9761-655e7314bef8)
 
@@ -1501,37 +1628,40 @@ download a report
 # Providers - Overview
 
 ![image](https://github.com/user-attachments/assets/1f234c6f-c88a-49f4-abcc-24c73f3d1549)
+
 The Providers page is accessible via the Providers then Overview button in the left sidebar menu. It provides access to Providers Dashboard, Create and Read information about Providers
 
-Path: `/data/perspective/client/RITI/Providers`
+**Path:** `/data/perspective/client/RITI/Providers`
 
 Ignition Designer Path: `Providers/Dashboard/Provider_Dashboard`
 
-Main Functions:
+**Main Functions:**
 
-Create new Provider 
+* Create new Provider 
 
 ![image](https://github.com/user-attachments/assets/6feb97d3-e2e2-4d21-9eb4-c053f7cd791b)
  
 ![image](https://github.com/user-attachments/assets/245aa69f-57f7-42ca-b1fb-993350e6dc5a)
  
-See Detail Information about Provider
+* See Detail Information about Provider
 
 ![image](https://github.com/user-attachments/assets/5cb35f60-d9c9-43c5-949d-6954f089e3d6)
  
-Search through all Providers
+* Search through all Providers
 
-Database
+**Database**
 
-Tables accessed by the view: `organization.Provider`
+* **Tables accessed by the view:**
 
-Stored procedures or named queries:
+* 1. `organization.Provider`
 
-`“Provider/Dashboard/ProvidersDashboardSelect”`
+* **Stored procedures or named queries:**
 
-`"Provider/Registration/Insert New Provider"`
+* 1. `“Provider/Dashboard/ProvidersDashboardSelect”`
 
-`"Provider/Registration/Update Provider"`
+* 2. `"Provider/Registration/Insert New Provider"`
+
+* 3. `"Provider/Registration/Update Provider"`
 
 ***
 ***
@@ -1553,9 +1683,11 @@ vendor Contacts(organization.VendorContacts)
 
 Make CRUD operations related to Vendor data(organization.VendorContacts, organization.Vendors(CRU), organization.VendorContacts)
 
-Available Tabs: TODO 
+Available Tabs:
 
-[Overview(Vendor
+[Vendor - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor---overview)
+
+[Vendor Details](https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor-details)
 
 ***
 
@@ -1565,27 +1697,27 @@ Available Tabs: TODO
 
 Vendor Overview Page allows Authenticated users to view, add, and edit vendors in the system. The page displays a list of vendors with details like business name, phone number, address, city, zip code, and website. Users can also filter vendors by business description and city. Clicking on a vendor's name allows drilling down into vendor details TODO , where Vendor related data can be viewed and edited. The top section includes summary cards that likely provide key statistics about vendors.
 
-* Page Overview
+**Page Overview**
 
-* 1. Purpose: Viewving and managing Vendors and related to them data
+**Purpose:** Viewving and managing Vendors and related to them data
 
-* 1. Page Name: Overview
+**Page Name:** Overview
 
-* 1. URL/Path: `/data/perspective/client/RITI/Vendors`
+**Path:** `/data/perspective/client/RITI/Vendors`
 
-* Main Functions:
+Main Functions:
 
-* 1. Create new Vendor
+* Create new Vendor
 
-* 1. Edit Existing Vendor
+* Edit Existing Vendor
 
-* 1. Search through all Vendors
+* Search through all Vendors
 
-* 1. View contacts and Notes related to Vendor
+* View contacts and Notes related to Vendor
 
-Database:
+**Database:**
 
-Tables accessed by the view: `organization.VendorContacts, organization.Vendors, organization.VendorContacts`
+* **Tables accessed by the view:** `organization.VendorContacts, organization.Vendors, organization.VendorContacts`
 
 ***
 
@@ -1596,25 +1728,25 @@ Tables accessed by the view: `organization.VendorContacts, organization.Vendors,
 To drill down to this page user need to click on Vendor Name at Vendor Dashboard TODO 
 This page allows view and update additional info about Vendor like:
 
-* Page Overview
+Page Overview
 
-* 1. Purpose: Viewving and managing Vendors Contacts and Notes data
+**Purpose:** Viewving and managing Vendors Contacts and Notes data
 
-* 2. URL/Path: /data/perspective/client/RITI/Vendors
+**Path:** /data/perspective/client/RITI/Vendors
 
-* 3. Part Path: Vendors/Detail/Vendor_Detail
+**Ignition Designer Path:** `Vendors/Detail/Vendor_Detail`
 
-* Main Functions:
+Main Functions:
 
-* 1. View Activityes(log of when contacts or notes were added)
+* View Activityes(log of when contacts or notes were added)
 
-* 2. Create/Update/Delete/View Vendors contacts
+* Create/Update/Delete/View Vendors contacts
 
-* 3. Create/Update/Delete/View Vendors notes
+* Create/Update/Delete/View Vendors notes
 
-Database:
+**Database:**
 
-Tables accessed or by the views: `organization.VendorContacts, organization.Vendors, organization.VendorContacts`
+* **Tables accessed or by the views:** `organization.VendorContacts, organization.Vendors, organization.VendorContacts`
 
 ***
 ***
@@ -1624,52 +1756,53 @@ Tables accessed or by the views: `organization.VendorContacts, organization.Vend
 
 ![image](https://github.com/user-attachments/assets/3b8b3687-f2c6-4c1f-b56f-d9c537f0debf)
 
-* Page Overview
+**Page Overview:**
 
-* 1. Purpose: Allows to create new Volunteers and filter Volunteers by some params to view them
+**Purpose:** Allows to create new Volunteers and filter Volunteers by some params to view them
 
-* 2. Page Name: Service
+**Page Name:** Service
 
-* 3. URL/Path: `/data/perspective/client/RITI/Volunteers/Service`
+**Path:** `/data/perspective/client/RITI/Volunteers/Service`
 
-* Main Functions:
+**Main Functions:**
 
-* 1. Create new Volunters
+* Create new Volunters
 
-* 2. View Volunteers
+* View Volunteers
 
-* 3. Search through Volunteers
+* Search through Volunteers
 
-* Database Interactions [ERD TODO
+Database:
 
-* 1. Tables accessed by the view: `staff.Volunteer, humans.Human, calendar.EventAttendance, calendar.CalendarEvents, humans.gender, participant.EventSchedule, participant.Events, participant.EventSheduleSelectedFacilitators`
+* **Tables accessed by the view:** `staff.Volunteer, humans.Human, calendar.EventAttendance, calendar.CalendarEvents, humans.gender, participant.EventSchedule, participant.Events, participant.EventSheduleSelectedFacilitators`
 
-* 2. Stored procedures or named queries: Volunteers/Dashboard/SelectVolunteers
+* **Stored procedures or named queries:** `Volunteers/Dashboard/SelectVolunteers`
 
 ***
 
 ## Volunteer - Volunteer Report
 
 ![image](https://github.com/user-attachments/assets/c9e02032-6e00-4b81-8143-8998d20efcb7)
-* Page Overview
 
-* 1. Purpose: Allows to gather info about Volunteers activityes
+**Page Overview:**
 
-* 2. Page Name: Report
+**Purpose:** Allows to gather info about Volunteers activityes
 
-* 3. URL/Path: /data/perspective/client/RITI/Volunteers/Report
+**Page Name:** Report
 
-* Main Functions:
+**Path:** `/data/perspective/client/RITI/Volunteers/Report`
 
-* 1. Generate report of Volunteers activityes
+**Main Functions:**
 
-* 2. Report filtering by date interval, Volunteers
+* Generate report of Volunteers activityes
+
+* Report filtering by date interval, Volunteers
 
 * 3. Sending Report data by email
 
-* Database Interactions [ERD TODO
+**Database**
 
-* 1. Tables accessed by the view: `humans.human, staff.volunteer, calendar.EventAttendance, calendar.CalendarEvents`
+* **Tables accessed by the view:** `humans.human, staff.volunteer, calendar.EventAttendance, calendar.CalendarEvents`
 
 ***
 ***
@@ -1681,17 +1814,17 @@ Tables accessed or by the views: `organization.VendorContacts, organization.Vend
  
 The Events page is accessible via the Events button in the left sidebar menu. It provides access to all event-related functionality, including viewing past events, statistics, creating new events, and managing participants' involvement.
 
-Path url: `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/RITI/EventsDiscovery`
 
-Available Tabs and Data Sources: TODO
+**Available Tabs and Data Sources:**
 
-[Events - Overview
+[Events - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---overview)
 
-[Events - Weekly Shcedule
+[Events - Weekly Shcedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---weekly-shcedule)
 
-[Events - Check-In
+[Events - Check-In](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---check-in)
 
-[Events - Attendance
+[Events - Attendance](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---attendance)
 
 ***
 
@@ -1701,83 +1834,101 @@ Available Tabs and Data Sources: TODO
 
 The Events page can be accessed by selecting the Events button in the left sidebar menu. It provides the ability to view the history of all events, view event statistics, create new events, and see the details of a selected event.
 
-Parth: `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/RITI/EventsDiscovery`
 
-Ignition Designer Path: (RITI) `Events/ParticipantEvents/Overview/Dashboard/Overview_Dashboard`
+**Ignition Designer Path:** 
 
-`Events/ParticipantEvents/Registration/Dashboard/RegisterEvent (Dock)`
+* (RITI) `Events/ParticipantEvents/Overview/Dashboard/Overview_Dashboard`
 
-Main Functions:
+* `Events/ParticipantEvents/Registration/Dashboard/RegisterEvent (Dock)`
 
-View history of all events
+**Main Functions:**
 
-View event statistics
+* View history of all events
 
-Create new events 
+* View event statistics
+
+* Create new events 
 
 ![image](https://github.com/user-attachments/assets/f73f06d9-6718-4086-b5d8-9e5d084660d1)
-View details of a selected event
+
+* View details of a selected event
 
 ![image](https://github.com/user-attachments/assets/9d64bf1f-6149-4e25-8715-19cfabcdfbfe)
-Database
 
-Tables accessed by the view: participant.Events
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-`“Event/ParticipantEvents/Overview/GetAllEvents”`
+* 1. `participant.Events`
 
-`“Event/ParticipantEvents/Registration/Insert_NewEvent”`
+* **Stored procedures or named queries:**
+
+* 1. `“Event/ParticipantEvents/Overview/GetAllEvents”`
+
+* 2. `“Event/ParticipantEvents/Registration/Insert_NewEvent”`
 
 ***
 
 ## Events - Weekly Shcedule
 
 ![image](https://github.com/user-attachments/assets/cc94d9c1-dfea-43ba-8c65-56ad6bac3bb8)
+
 The Weekly Schedule page is accessible by selecting the Events button in the left sidebar menu and then navigating to the Weekly Schedule tab. It provides access to a calendar view of events and scheduled entries.
 
-Parth: `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/RITI/EventsDiscovery`
 
-Ignition Designer Path: `Participants/Case Notes/Dashboard/Main/Dashboard_Case_Notes`
+**Ignition Designer Path:** `Participants/Case Notes/Dashboard/Main/Dashboard_Case_Notes`
 
-Main Functions:
+**Main Functions:**
 
-Display a calendar with events and notes
+* Display a calendar with events and notes
 
-Add notes to specific days on the calendar
+* Add notes to specific days on the calendar
 
 ![image](https://github.com/user-attachments/assets/24b5a058-4b9a-46e0-9def-de25d6aa7b0b)
-Database
 
-Tables accessed by the view: participant.Events; participant.EventLocations 
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-`“Event/ParticipantEvents/WeeklySchedule/Get_Events_PerLocationAndTime_Multi”`
+* 1. `participant.Events;`
+
+* 2. `participant.EventLocations;`
+
+* **Stored procedures or named queries:**
+
+* 1. `“Event/ParticipantEvents/WeeklySchedule/Get_Events_PerLocationAndTime_Multi”`
 
 ***
 
 ## Events - Check-In
 
 ![image](https://github.com/user-attachments/assets/f90a4d03-6606-4356-96be-fc2c2fb0daaa)
+
 The The Check-In page is accessible by selecting the Events button in the left sidebar menu and then navigating to the Check-In tab. It allows users to assign one or multiple participants to a selected event.
 
-Parth: `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/RITI/EventsDiscovery`
 
-Ignition Designer Path: (RITI) `Events/ParticipantEvents/CheckIn/Dashboard/Event_CheckIn`
+**Ignition Designer Path:** (RITI) `Events/ParticipantEvents/CheckIn/Dashboard/Event_CheckIn`
 
-Main Functions:
+**Main Functions:**
 
-Display a list of participants and events
+* Display a list of participants and events
 
-Assign selected participant(s) to an event (Check-In)
+* Assign selected participant(s) to an event (Check-In)
 
 ![image](https://github.com/user-attachments/assets/0cb05a6c-fb50-4cbf-9e03-8f162fa66aeb)
+
 Database
 
-Tables accessed by the view: `participant.Events; participant.EventLocations`
+**Tables accessed by the view:** 
 
-Stored procedures or named queries: `“Event/ParticipantEvents/CheckIn/EventsListForADay”`
+* 1. `participant.Events; participant.EventLocations`
+
+**Stored procedures or named queries:** 
+
+* 1. `“Event/ParticipantEvents/CheckIn/EventsListForADay”`
 
 ***
 
@@ -1787,25 +1938,31 @@ Stored procedures or named queries: `“Event/ParticipantEvents/CheckIn/EventsLi
 
 The The Attendance page is accessible by selecting the Events button in the left sidebar menu and then navigating to the Attendance tab. It  provides statistics and history about all events and participant attendance.
 
-Parth:` /data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/RITI/EventsDiscovery`
 
-Ignition Designer Path: (RITI) `Events/ParticipantEvents/Attendance/Dashboard/AttendanceHistory`
+**Ignition Designer Path:** (RITI) `Events/ParticipantEvents/Attendance/Dashboard/AttendanceHistory`
 
-Main Functions:
+**Main Functions:**
 
-Display overall event attendance statistics
+* Display overall event attendance statistics
 
-Track participant engagement across events
+* Track participant engagement across events
 
-Database
+**Database**
 
-Tables accessed by the view: `participant.Events; participant.EventLocations; participant.Participant`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries: 
+* 1. `participant.Events;`
 
-`“Event/ParticipantEvents/Attendance/Attendance_Total”`
+* 2. `participant.EventLocations;`
 
-`“Event/ParticipantEvents/Attendance/Attendance_Total_Summary”`
+* 3. `participant.Participant;`
+
+* **Stored procedures or named queries:** 
+
+* 1. `“Event/ParticipantEvents/Attendance/Attendance_Total”`
+
+* 2. `“Event/ParticipantEvents/Attendance/Attendance_Total_Summary”`
 
 ***
 ***
@@ -1815,303 +1972,339 @@ Stored procedures or named queries:
 
 ![image](https://github.com/user-attachments/assets/35bd79e4-d5d7-4e99-9a9d-7eaf7105862b)
 ![image](https://github.com/user-attachments/assets/964c56b5-3e5f-4ac8-839d-c9995d119d7c)
+
 The System Settings page is accessible to users only with the admin role via the Settings button located at the bottom of the left sidebar menu. This page provides administrators with centralized access to all site functionalities.
 
-Path url: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Path: (RITI) `Settings/Dashboard/Settings_Dashboard`
+**Ignition Path:** (RITI) `Settings/Dashboard/Settings_Dashboard`
 
-**Available Tabs and Data Sources:** TODO
+**Available Tabs and Data Sources:**
 
-[Settings - Humans
+[Settings - Humans](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---humans)
 
-[Settings - Merge
+[Settings - Merge](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---merge)
 
-[Settings - Congregation
+[Settings - Staff](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---staff)
 
-[Settings - Volunteers
+[Settings - Congregation](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---congregation)
 
-[Settings - Programs
+[Settings - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---volunteers)
 
-[Settings - Services
+[Settings - Programs](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---programs)
 
-[Settings - Events
+[Settings - Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---services)
 
-[Settings - Shelter
+[Settings - Events](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---events)
 
-[Settings - Bed Log
-
-[Settings - Winter Shelter
+[Settings - Shelter](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---shelter)
 
 ***
 
 ## Settings - Humans
 
 ![image](https://github.com/user-attachments/assets/b1b78bec-ce23-48d0-ab14-e94f9d15b3ab)
+
 The Humans tab is the first tab within the Settings page, accessible via Humans tab. It provides access all CRUD operations with Case Notes records.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Settings/Humans/Dashboard/Main/DashboardHumans`
+**Ignition Designer Path:** (RITI) `Settings/Humans/Dashboard/Main/DashboardHumans`
 
-Main Functions:
+**Main Functions:**
 
-Display a list of all humans (staff, participants, volunteers, etc.)
+* Display a list of all humans (staff, participants, volunteers, etc.)
 
-View detailed information Participants 
+* View detailed information Participants 
 
 ![image](https://github.com/user-attachments/assets/0b9ea008-5fd5-461b-a027-fb7e956c6eaa)
-Provide a search function to filter and locate specific individuals
 
-Database
+* Provide a search function to filter and locate specific individuals
 
-Tables accessed by the view: `participant.Participant; humans.Human; staff.Employee; staff.Volunteer; humans.GroupMembership`
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** `participant.Participant; humans.Human; staff.Employee; staff.Volunteer; humans.GroupMembership`
 
-`"Settings/Humans/HumansSelect"`
+* **Stored procedures or named queries:** `"Settings/Humans/HumansSelect"`
 
 ***
 
 ## Settings - Merge
 
 ![image](https://github.com/user-attachments/assets/5b2c3658-f705-45bb-855e-faf976b19d2c)
+
 The Merge tab is the second tab within the Settings page, accessible via Merge tab. It allows users to resolve duplicate entries by merging two selected participant profiles into a single, unified record.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Settings/Merge/MergeParticipants`
+**Ignition Designer Path:** (RITI) `Settings/Merge/MergeParticipants`
 
-Main Functions:
+**Main Functions:**
 
-Select two participants for merging
+* Select two participants for merging
 
 ![image](https://github.com/user-attachments/assets/2de68306-784e-444d-958d-b5678bfbc3f7)
-Merge their information into one consolidated participant profile
+
+* Merge their information into one consolidated participant profile
 
 ![image](https://github.com/user-attachments/assets/30e078f8-f928-46b2-83a8-eff7f16190b7)
-Ensure data consistency by removing duplicates while preserving relevant details
 
-Database
+* Ensure data consistency by removing duplicates while preserving relevant details
 
-Tables accessed by the view: `participant.Participant; humans.Human;`
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-path - `Settings/Merge/Templates/ConfirmMerge_popup/root/Root Actions/OK button onActionPerformed script`
+* 1. `participant.Participant;`
+
+* 2. `humans.Human;`
+
+* **Stored procedures or named queries:**
+
+* 1. path - `Settings/Merge/Templates/ConfirmMerge_popup/root/Root Actions/OK button onActionPerformed script`
 
 ***
 
 ## Settings - Staff
 
 ![image](https://github.com/user-attachments/assets/4d7f4035-164f-40bb-a558-cdde7f926871)
+
 The Staff tab is accessible through the Settings page. It provides access to the creation and management of user accounts, including assigning various roles such as Administrator, Manager, Volunteer, and others.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Settings/Staff/Dashboard/Main/DashboardStaffSettings`
+**Ignition Designer Path:** (RITI) `Settings/Staff/Dashboard/Main/DashboardStaffSettings`
 
-Main Functions:
+**Main Functions:**
 
-Create new/ Update user accounts (staff members)
+* Create new/ Update user accounts (staff members)
 
 ![image](https://github.com/user-attachments/assets/5a97876a-8f1e-482a-a639-382dabdfaf9e)
-Assign roles such as Administrator, Manager, Volunteer, etc.
+
+* Assign roles such as Administrator, Manager, Volunteer, etc.
 
 ![image](https://github.com/user-attachments/assets/bfd76d06-589a-406e-b385-83c460a8375b)
-Manage user permissions and access levels based on assigned roles
 
-Database
+* Manage user permissions and access levels based on assigned roles
 
-Tables accessed by the view: `humans.Human; staff.Employee`
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:** 
 
-`"Settings/Staff/Insert New Human"`
+* 1. `humans.Human;`
 
-`"Settings/Staff/InsertNewStaff"`
+* 2. `staff.Employee`
+
+* **Stored procedures or named queries:**
+
+* 1. `"Settings/Staff/Insert New Human"`
+
+* 2. `"Settings/Staff/InsertNewStaff"`
 
 ***
 
 ## Settings - Congregation
 
 ![image](https://github.com/user-attachments/assets/3596dc95-a894-4aeb-a5bf-17eb0593ffda)
+
 The Congregation tab is accessible through the Settings page. It allows users (Admin) to view all congregations and edit their information.
 
-Path: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Settings/Congregations/Dashboard/Main/DashboardCongregationSettings`
+**Ignition Designer Path:** (RITI) `Settings/Congregations/Dashboard/Main/DashboardCongregationSettings`
 
-Main Functions:
+**Main Functions:**
 
-View a list of all congregations
+* View a list of all congregations
 
-See detailed information about a selected congregation
+* See detailed information about a selected congregation
 
-Edit details and information for each congregation
+* Edit details and information for each congregation
 
-Use Bulk Update to update one or more congregations at the same time
+* Use Bulk Update to update one or more congregations at the same time
 
 ![image](https://github.com/user-attachments/assets/5cb8a0d5-a329-4d42-9548-70c587a70195)
 
-Database
+**Database**
 
-Tables accessed by the view: organization.Congregation
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `organization.Congregation`
 
-`“Settings/Congregations/CongregationSelect”`
+* **Stored procedures or named queries:**
 
-`"WinterShelterGlobal/Registration/InsertCongregationLog"`
+* 1. `“Settings/Congregations/CongregationSelect”`
+
+* 2. `"WinterShelterGlobal/Registration/InsertCongregationLog"`
 
 ***
 
 ## Settings - Volunteers
 
 ![image](https://github.com/user-attachments/assets/bccea195-6633-4290-95ff-7be5bdb6bd0a)
+
 The Volunteers tab is accessible through the Settings page. It allows users (Admin) to view all volunteers.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Settings/Volunteers/Dashboard/Main/DashboardVolunteerSettings`
+**Ignition Designer Path:** (RITI) `Settings/Volunteers/Dashboard/Main/DashboardVolunteerSettings`
 
-Main Functions:
+**Main Functions:**
 
-View a list of all volunteers
+* View a list of all volunteers
 
-Database
+**Database**
 
-Tables accessed by the view: `staff.Volunteer`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `staff.Volunteer`
 
-`"Settings/Volunteers/VolunteersSelect"`
+* **Stored procedures or named queries:**
+
+* 1. `"Settings/Volunteers/VolunteersSelect"`
 
 ***
 
 ## Settings - Programs
 
 ![image](https://github.com/user-attachments/assets/41da7f12-dbdf-4185-821b-c6ac8ff79bb8)
+
 The Programs tab is accessible through the Settings page. It allows users (Admin) to view all Programs, create new or edit their information.
 
-Path: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Settings/Programs/Dashboard/Main/DashboardProgramsSettings`
+**Ignition Designer Path:** (RITI) `Settings/Programs/Dashboard/Main/DashboardProgramsSettings`
 
-Main Functions:
+**Main Functions:**
 
-View a list of all programs
+* View a list of all programs
 
-Create new program
+* Create new program
 
-Edit information for selected program
+* Edit information for selected program
 
 ![image](https://github.com/user-attachments/assets/da77a11e-e7bc-4c79-9789-498051b4e616)
 
-Database
+**Database**
 
-Tables accessed by the view: `interaction.Program`
+* **Tables accessed by the view:**
 
-Stored procedures or named queries:
+* 1. `interaction.Program`
 
-`“Settings/Programs/ProgramsSettingsSelect”`
+* **Stored procedures or named queries:**
 
-`"Settings/Programs/ProgramSettingsInsert"`
+* 1. `“Settings/Programs/ProgramsSettingsSelect”`
 
-`"Settings/Programs/ProgramSettingsUpdateActive"`
+* 1. `"Settings/Programs/ProgramSettingsInsert"`
+
+* 1. `"Settings/Programs/ProgramSettingsUpdateActive"`
 
 ***
 
 ## Settings - Services
 
 ![image](https://github.com/user-attachments/assets/52785440-bd9e-4fe7-8bc9-4b32a1bcf37c)
+
 The Services tab is accessible through the Settings page. It allows users (Admin) to view all Services , create new or edit their information.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI)  `Settings/Services/Dashboard/Main/DashboardServicesSettings`
+**Ignition Designer Path:** (RITI)  `Settings/Services/Dashboard/Main/DashboardServicesSettings`
 
-Main Functions:
+**Main Functions:**
 
-View a list of all services
+* View a list of all services
 
-Create new service
+* Create new service
 
-Edit information for selected service
+* Edit information for selected service
 
 ![image](https://github.com/user-attachments/assets/21b58771-761c-48b1-8501-a3a71087c636)
-Database
 
-Tables accessed by the view: interaction.Service
+**Database**
 
-Stored procedures or named queries:
+* **Tables accessed by the view:**
 
-`“Settings/Services/ServicesSettingsSelect”`
+* 1. `interaction.Service`
 
-`"Settings/Services/ServiceSettingsServiceInsert"`
+* **Stored procedures or named queries:**
 
-`"Settings/Services/ServiceSettingsUpdateActive"`
+* 1. `“Settings/Services/ServicesSettingsSelect”`
+
+* 1. `"Settings/Services/ServiceSettingsServiceInsert"`
+
+* 1. `"Settings/Services/ServiceSettingsUpdateActive"`
 
 ***
 
 ## Settings - Events
 
 ![image](https://github.com/user-attachments/assets/27600960-463e-48c1-8896-f06eef9fbab7)
+
 The Events tab is accessible through the Settings page. It allows users (Admin) to configure parameters required for creating new events.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Events/ParticipantEvents/Settings/EventsSettings`
+**Ignition Designer Path: (RITI)** `Events/ParticipantEvents/Settings/EventsSettings`
 
-Main Functions:
+**Main Functions:**
 
-View a list of all catogorys/ location
+* View a list of all catogorys/ location
 
-Create new category / location
+* Create new category / location
 
-Database
+**Database**
 
-Tables accessed by the view: participant.EventLocations, participant.EventCategories; calendar.CalendarEvents
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `participant.EventLocations;`
 
-`“Event/ParticipantEvents/Settings/GetCategoryFilter”`
+* 2. `participant.EventCategories; `
 
-`“Event/ParticipantEvents/Locations/GetLocationsWithOrder”`
+* 3. `calendar.CalendarEvents;`
 
-`"Event/ParticipantEvents/Locations/LocationsSettingsInsert"`
+* **Stored procedures or named queries:**
 
-`"Event/ParticipantEvents/Settings/CategorySettingsInsert"`
+* 1. `“Event/ParticipantEvents/Settings/GetCategoryFilter”`
+
+* 2. `“Event/ParticipantEvents/Locations/GetLocationsWithOrder”`
+
+* 3. `"Event/ParticipantEvents/Locations/LocationsSettingsInsert"`
+
+* 4. `"Event/ParticipantEvents/Settings/CategorySettingsInsert"`
 
 ***
 
 ## Settings - Shelter
 
 ![image](https://github.com/user-attachments/assets/31ffa70b-0314-44c0-8ed4-3041e9574e3f)
+
 The Shelter tab is accessible through the Settings page. It allows users (Admin) to view and manage all shelters in the system.
 
-Parth: `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/RITI/Settings`
 
-Ignition Designer Path: (RITI) `Shelter/Settings/Settings`
+**Ignition Designer Path:** (RITI) `Shelter/Settings/Settings`
 
-Main Functions:
+**Main Functions:**
 
-View a list of all shelters
+* View a list of all shelters
 
-Configure selected shelter, including adding or editing Rooms, Beds
+* Configure selected shelter, including adding or editing Rooms, Beds
 
-Edit or remove existing shelters and their configurations.
+* Edit or remove existing shelters and their configurations.
 
 ![image](https://github.com/user-attachments/assets/1d91c654-7ebc-44f1-bb35-0fb54906a9c5)
 
-Database
+**Database**
 
-Tables accessed by the view: `lodging.Facility`
+* **Tables accessed by the view:** 
 
-Stored procedures or named queries:
+* 1. `lodging.Facility`
 
-`“Shelter/Reservations/SelectFacilitiesForReservations“`
+* **Stored procedures or named queries:**
 
-`“Shelter/Settings/AddNewShelter”`
+* 1. `“Shelter/Reservations/SelectFacilitiesForReservations“`
 
-`“Shelter/Settings/GetRoomsForShelter”`
+* 2. `“Shelter/Settings/AddNewShelter”`
+
+* 3. `“Shelter/Settings/GetRoomsForShelter”`
