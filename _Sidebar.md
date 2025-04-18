@@ -1,5 +1,5 @@
 --- 
-<details open>
+<details>
   <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki">Wiki</a></summary>
 
 <details>
