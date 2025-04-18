@@ -27,7 +27,7 @@ RITI is made up of multiple components:
 
 - [RITI Documentation](https://github.com/OpenHMSHub/Documentation/wiki/RITI)
 - [Winter Shelter Portal](https://github.com/OpenHMSHub/Documentation/wiki/Winter-Shelter-Portal)
-- 🔍 [Discovery Module](https://github.com/OpenHMSHub/Documentation/wiki/Discovery)
+- [Discovery Module](https://github.com/OpenHMSHub/Documentation/wiki/Discovery)
 
 ---
 
@@ -35,14 +35,6 @@ RITI is made up of multiple components:
 
 - [Entity Relationship Diagrams](https://github.com/OpenHMSHub/Documentation/wiki/Entity-Relationship-Diagrams)
 - [User Roles and Permissions](https://github.com/OpenHMSHub/Documentation/wiki/User-Roles-and-Permissions)
-
----
-
-## Contributing & Community
-
-We welcome contributions from developers, designers, social workers, and anyone interested in solving real-world housing challenges.
-
-_Coming soon: Contribution guide & code of conduct._
 
 ---
 
