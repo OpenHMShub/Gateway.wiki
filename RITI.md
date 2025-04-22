@@ -253,7 +253,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 ***
 
-## Participant - Services
+## Participants - Services
 
 ![image](https://github.com/user-attachments/assets/5dcbd009-7790-438c-a12e-baed0ecd3bea)
 
@@ -339,7 +339,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 ***
 
-## Participant - Suspensions
+## Participants - Suspensions
 
 ![image](https://github.com/user-attachments/assets/d92085d0-0e1f-46fc-800c-d382112c6163)
 
@@ -369,7 +369,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 ***
 
-## Participant - Task
+## Participants - Task
 
 ![image](https://github.com/user-attachments/assets/12b85331-5fce-42e0-a3fc-ee6e3a55f283)
 
@@ -547,7 +547,7 @@ The Campus Store page can be accessed by navigating to Participants and then sel
 
 ***
 
-## Participant - Storage Bins
+## Participants - Storage Bins
 
 ![image](https://github.com/user-attachments/assets/a53f40e4-7dfb-41cc-8cbe-c0238d31bfab)
 
