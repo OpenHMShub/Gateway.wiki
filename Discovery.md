@@ -41,7 +41,7 @@ The Participants page is accessible via the Participants button in the bottom me
 
 * Display a list of all participants.
 
-* See Detail Information about Partitipants
+* See Detail Information about Participants
 
 **Database:**
 
