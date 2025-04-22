@@ -12,7 +12,7 @@ Path: `/data/perspective/client/WinterShelterPortal/Discovery`
 
 * Optimized for mobile devices and accessible via browser.
 
-**Available Tabs and Data Sources:** TODO
+**Available Tabs and Data Sources:**
 
 [Participants](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#participants)
 
