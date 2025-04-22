@@ -796,7 +796,7 @@ The Incidents page is accessible via the Incidents tab in the participant detail
 
 * 1. `“Participants/Incidents/IncidentDetailSelect”`
 
-* 1. `"Participants/Incidents/IncidentDetailInsert"`
+* 2. `"Participants/Incidents/IncidentDetailInsert"`
 
 ***
 ***
@@ -852,7 +852,7 @@ This Shelter Overview page is accessible via the Shelter then Overview button in
 
 * Displays KPI’s about all shelters or selected one 
 
-[image](https://github.com/user-attachments/assets/87d9bd50-1b37-45d2-8054-c9b3097ee344)
+![image](https://github.com/user-attachments/assets/87d9bd50-1b37-45d2-8054-c9b3097ee344)
 
 * Search through Shelter Overview Dashboard
 
@@ -874,9 +874,9 @@ This Shelter Overview page is accessible via the Shelter then Overview button in
 
 This Shelter Waitlist page is accessible via the Shelter then Wait List button in the left sidebar menu. It displays Waiting List, provides access to view detailed info about participant.
 
-**Path:** /data/perspective/client/RITI/Shelter/:tab_id
+**Path:** `/data/perspective/client/RITI/Shelter/:tab_id`
 
-**Ignition Designer Path:** Shelter/Waiting List/WaitListDetail
+**Ignition Designer Path:** `Shelter/Waiting List/WaitListDetail`
 
 **Main Functions:**
 
@@ -1732,7 +1732,7 @@ Page Overview
 
 **Purpose:** Viewving and managing Vendors Contacts and Notes data
 
-**Path:** /data/perspective/client/RITI/Vendors
+**Path:** `/data/perspective/client/RITI/Vendors`
 
 **Ignition Designer Path:** `Vendors/Detail/Vendor_Detail`
 
@@ -1794,9 +1794,9 @@ Database:
 
 **Main Functions:**
 
-* Generate report of Volunteers activityes
+* 1.Generate report of Volunteers activityes
 
-* Report filtering by date interval, Volunteers
+* 2.Report filtering by date interval, Volunteers
 
 * 3. Sending Report data by email
 
