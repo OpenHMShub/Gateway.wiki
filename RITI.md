@@ -161,7 +161,7 @@ The Participant page is accessible via the Participant then Overview button in t
 ![image](https://github.com/user-attachments/assets/bc0034fa-fb89-40a2-a185-eedfccdcfbc3)
 ![image](https://github.com/user-attachments/assets/2b1f6429-ab7f-4008-835f-77b8f208cbd0)
 
-* See Detail Information about Participants TODO link
+* See Detail Information about Participants
 
 ![image](https://github.com/user-attachments/assets/8b5c01d8-9686-4f99-86a8-3db17cfcf4f1)
 
@@ -1695,7 +1695,7 @@ Available Tabs:
 
 ![image](https://github.com/user-attachments/assets/4d820d64-9839-4d45-9804-0ee022c025ba)
 
-Vendor Overview Page allows Authenticated users to view, add, and edit vendors in the system. The page displays a list of vendors with details like business name, phone number, address, city, zip code, and website. Users can also filter vendors by business description and city. Clicking on a vendor's name allows drilling down into vendor details TODO , where Vendor related data can be viewed and edited. The top section includes summary cards that likely provide key statistics about vendors.
+Vendor Overview Page allows Authenticated users to view, add, and edit vendors in the system. The page displays a list of vendors with details like business name, phone number, address, city, zip code, and website. Users can also filter vendors by business description and city. Clicking on a vendor's name allows drilling down into vendor details , where Vendor related data can be viewed and edited. The top section includes summary cards that likely provide key statistics about vendors.
 
 **Page Overview**
 
@@ -1725,7 +1725,7 @@ Main Functions:
 
 ![image](https://github.com/user-attachments/assets/7f040366-d4e8-40c0-9206-65402b8eafdb)
 
-To drill down to this page user need to click on Vendor Name at Vendor Dashboard TODO 
+To drill down to this page user need to click on Vendor Name at Vendor Dashboard
 This page allows view and update additional info about Vendor like:
 
 Page Overview
