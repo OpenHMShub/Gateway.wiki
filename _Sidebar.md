@@ -30,7 +30,7 @@
   <details>
     <summary>Participants</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-overview">Participants - Overview</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---overview">Participants - Overview</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-referrals">Participants - Referrals</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-case-notes">Participants - Case Notes</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-services">Participants - Services</a></li>
