@@ -121,7 +121,7 @@
     <summary>Events</summary>
     <ul>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---overview">Events - Overview</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---weekly-schedule">Events - Weekly Schedule</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---weekly-shcedule">Events - Weekly Schedule</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---check-in">Events - Check-In</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---attendance">Events - Attendance</a></li>
     </ul>
