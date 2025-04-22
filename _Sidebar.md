@@ -30,19 +30,19 @@
   <details>
     <summary>Participants</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-overview">Participant - Overview</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-overview">Participants - Overview</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-referrals">Participants - Referrals</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-case-notes">Participants - Case Notes</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-services">Participant - Services</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-services">Participants - Services</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-drug-screen">Participants - Drug Screen</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-incidents">Participants - Incidents</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-suspensions">Participant - Suspensions</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-task">Participant - Task</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-task">Participants - Task</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-assignments">Participants - Assignments</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-batch-services">Participants - Batch Services</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-batch-program">Participants - Batch Program</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-campus-store">Participants - Campus Store</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-storage-bins">Participant - Storage Bins</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-storage-bins">Participants - Storage Bins</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-medications">Participants - Medications</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-detail-activity">Participants - Detail - Activity</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-detail-registration">Participants - Detail - Registration</a></li>
