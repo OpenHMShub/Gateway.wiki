@@ -104,7 +104,7 @@ The Participant page is accessible via the Participant button in the left sideba
 
 **Available Tabs and Data Sources:**
 
-* [Partitipant - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#partitipant---overview)
+* [Participant - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---overview)
 
 * [Participants - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---referrals)
 
@@ -144,11 +144,11 @@ The Participant page is accessible via the Participant button in the left sideba
 
 ***
 
-## Partitipant - Overview
+## Participant - Overview
 
 ![image](https://github.com/user-attachments/assets/fc337ed6-76e8-4331-a4ba-2691a2d35feb)
 
-The Participant page is accessible via the Participant then Overview button in the left sidebar menu. It provides access to Partitipant Dashboard, Create and Read Operations with Partitipants
+The Participant page is accessible via the Participant then Overview button in the left sidebar menu. It provides access to Participant Dashboard, Create and Read Operations with Participants
 
 **Path:** `/data/perspective/client/RITI/Participants`
 
@@ -156,16 +156,16 @@ The Participant page is accessible via the Participant then Overview button in t
 
 **Main Functions:**
 
-* Create new Partitipants
+* Create new Participants
 
 ![image](https://github.com/user-attachments/assets/bc0034fa-fb89-40a2-a185-eedfccdcfbc3)
 ![image](https://github.com/user-attachments/assets/2b1f6429-ab7f-4008-835f-77b8f208cbd0)
 
-* See Detail Information about Partitipants TODO link
+* See Detail Information about Participants TODO link
 
 ![image](https://github.com/user-attachments/assets/8b5c01d8-9686-4f99-86a8-3db17cfcf4f1)
 
-* Search through all Partitipants
+* Search through all Participants
 
 ![image](https://github.com/user-attachments/assets/2a58365a-c938-4eda-b2b9-1463ad0ba1cf)
 
@@ -197,7 +197,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 * See Information about Referral
 
-* Search through all Partitipants
+* Search through all Participants
 
 ![image](https://github.com/user-attachments/assets/c57de8d6-891b-4fbc-bc9f-b2933aa63ef8)
  
@@ -535,7 +535,7 @@ The Campus Store page can be accessed by navigating to Participants and then sel
 
 * **Tables accessed by the view:**
 
-* 1. `participant.Partitipant; `
+* 1. `participant.Participant; `
 
 * 2. `store.CampusStore;`
 
@@ -573,7 +573,7 @@ The Storage Bins page can be accessed by navigating to Participants and then sel
 
 * **Tables accessed by the view:** 
 
-* 1. `participant.Partitipant;` 
+* 1. `participant.Participant;` 
 
 * 2. `participant.vwStorageBinsLogDetails;` 
 
@@ -648,7 +648,7 @@ The Activity page can be accessed via the Activity tab button in the participant
 
 * 1. `humans.Human; `
 
-* 2. `partitipant.Participant;`
+* 2. `participant.Participant;`
 
 * **Stored procedures or named queries:**
 
