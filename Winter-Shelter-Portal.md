@@ -129,7 +129,7 @@ The FAQ tab offers responses to common questions and relevant contact informatio
 
 **Page Overview:**
 
-**Parth:** `/data/perspective/client/WinterShelterPortal/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/WinterShelterPortal/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** (Global) `WinterShelterGlobal/Detail/Tabs/Detail_FAQ`
 
