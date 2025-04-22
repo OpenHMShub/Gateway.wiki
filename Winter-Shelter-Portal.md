@@ -69,7 +69,7 @@ The Registration tab provides the administrator with a way to record new fee inf
 
 **Path:** `/data/perspective/client/WinterShelterPortal/WinterShelter/Congregations/Detail/:locationId/:backID/:tab_id`
 
-**Ignition Designer Path:** (Global) `WinterShelterGlobal/Detail/Tabs/Detail_Schedule` / 
+**Ignition Designer Path:** (Global) `WinterShelterGlobal/Detail/Tabs/Detail_Schedule`
 
 **Main Functions:**
 
