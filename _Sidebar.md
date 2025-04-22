@@ -36,7 +36,7 @@
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-services">Participants - Services</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-drug-screen">Participants - Drug Screen</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-incidents">Participants - Incidents</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-suspensions">Participant - Suspensions</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-suspensions">Participants - Suspensions</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant-task">Participants - Task</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-assignments">Participants - Assignments</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants-batch-services">Participants - Batch Services</a></li>
