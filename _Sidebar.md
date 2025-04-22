@@ -3,9 +3,6 @@
   <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki">Wiki</a></summary>
 
 <details>
-  <summary>Getting Started</summary>
-
-- <details>
   <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki/Instalation-Guide">Installation Guide</a></summary>
 
    - [RITI — Room in the Inn](https://github.com/OpenHMSHub/Documentation/wiki/Instalation-Guide#riti--room-in-the-inn)
@@ -13,40 +10,6 @@
    - [Installation on Windows](https://github.com/OpenHMSHub/Documentation/wiki/Instalation-Guide#installation-on-windows)
    - [Installation on Mac OS](https://github.com/OpenHMSHub/Documentation/wiki/Instalation-Guide#installation-on-mac-os)
    - [Installation on Linux](https://github.com/OpenHMSHub/Documentation/wiki/Instalation-Guide#installation-on-linux)
-  </details>
-
-- <details>
-  <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation">Windows Installation Guide</a></summary>
-  
-  - [Introduction](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#introduction)
-  - [I. Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#i-ignition-setup)
-  - [II. Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#ii-microsoft-sql-server-setup)
-  - [III. Project Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#iii-project-setup)
-  - [IV. Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#iv-database-setup)
-  - [V. Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#v-email-profile-setup)
-  </details>
-
-- <details>
-  <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation">Linux Installation Guide</a></summary>
-  
-  - [Introduction](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#introduction)
-  - [I. Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#i-ignition-setup)
-  - [II. Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#ii-microsoft-sql-server-setup)
-  - [III. Project Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#iii-project-setup)
-  - [IV. Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#iv-database-setup)
-  - [V. Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#v-email-profile-setup)
-  </details>
-
-- <details>
-  <summary> <a href="https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation">Mac OS Installation Guide</a></summary>
-
-  - [Introduction](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#introduction)
-  - [I. Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#i-ignition-setup)
-  - [II. Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#ii-microsoft-sql-server-setup)
-  - [III. Project Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#iii-project-setup)
-  - [IV. Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#iv-database-setup)
-  - [V. Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#v-email-profile-setup)
-  </details>
 </details>
 
 <details>
