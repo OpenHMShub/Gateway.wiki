@@ -9,7 +9,7 @@ Access is granted by an administrator via email invitation.
 
 **Path:** `/data/perspective/client/WinterShelterPortal/WinterShelter/Congregations/Detail/:locationId/:backID/:tab_id`
 
-🔹 Main Tabs: TODO
+🔹 Main Tabs:
 
 * Registration – Allows organizations to sign up or update shelter details, including contact info, shelter location, and capacity.
 
