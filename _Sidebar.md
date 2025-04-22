@@ -73,38 +73,38 @@
   <details>
     <summary>Winter Shelter</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-overview">Winter Shelter - Overview</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-schedule">Winter Shelter - Schedule</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-attendance">Winter Shelter - Attendance</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-registration">Winter Shelter - Registration</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-congregation">Winter Shelter - Congregation</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-notes">Winter Shelter - Notes</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-forecast">Winter Shelter - Forecast</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-support">Winter Shelter - Support</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---overview">Winter Shelter - Overview</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---schedule">Winter Shelter - Schedule</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---attendance">Winter Shelter - Attendance</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---registration">Winter Shelter - Registration</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---congregation">Winter Shelter - Congregation</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---notes">Winter Shelter - Notes</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---forecast">Winter Shelter - Forecast</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---support">Winter Shelter - Support</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details">Winter Shelter Details</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-activity">Winter Shelter Details - Activity</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-registration">Winter Shelter Details - Registration</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-schedule">Winter Shelter Details - Schedule</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-volunteers">Winter Shelter Details - Volunteers</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-referrals">Winter Shelter Details - Referrals</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-support">Winter Shelter Details - Support</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-tasks">Winter Shelter Details - Tasks</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-notes">Winter Shelter Details - Notes</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details-faq">Winter Shelter Details - FAQ</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity">Winter Shelter Details - Activity</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---registration">Winter Shelter Details - Registration</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---schedule">Winter Shelter Details - Schedule</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---volunteers">Winter Shelter Details - Volunteers</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---referrals">Winter Shelter Details - Referrals</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---support">Winter Shelter Details - Support</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---tasks">Winter Shelter Details - Tasks</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---notes">Winter Shelter Details - Notes</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---faq">Winter Shelter Details - FAQ</a></li>
     </ul>
   </details>
 
   <details>
     <summary>Providers</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#providers-overview">Providers - Overview</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#providers---overview">Providers - Overview</a></li>
     </ul>
   </details>
 
   <details>
     <summary>Vendors</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor-overview">Vendor - Overview</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor---overview">Vendor - Overview</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor-details">Vendor Details</a></li>
     </ul>
   </details>
@@ -112,33 +112,33 @@
   <details>
     <summary>Volunteer</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#volunteer-service-history">Volunteer - Service History</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#volunteer-volunteer-report">Volunteer - Volunteer Report</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#volunteer---service-history">Volunteer - Service History</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#volunteer---volunteer-report">Volunteer - Volunteer Report</a></li>
     </ul>
   </details>
 
   <details>
     <summary>Events</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events-overview">Events - Overview</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events-weekly-schedule">Events - Weekly Schedule</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events-check-in">Events - Check-In</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events-attendance">Events - Attendance</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---overview">Events - Overview</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---weekly-schedule">Events - Weekly Schedule</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---check-in">Events - Check-In</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---attendance">Events - Attendance</a></li>
     </ul>
   </details>
 
   <details>
     <summary>System Settings</summary>
     <ul>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-humans">Settings - Humans</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-merge">Settings - Merge</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-staff">Settings - Staff</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-congregation">Settings - Congregation</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-volunteers">Settings - Volunteers</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-programs">Settings - Programs</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-services">Settings - Services</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-events">Settings - Events</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings-shelter">Settings - Shelter</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---humans">Settings - Humans</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---merge">Settings - Merge</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---staff">Settings - Staff</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---congregation">Settings - Congregation</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---volunteers">Settings - Volunteers</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---programs">Settings - Programs</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---services">Settings - Services</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---events">Settings - Events</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---shelter">Settings - Shelter</a></li>
     </ul>
   </details>
   </details>
