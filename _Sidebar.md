@@ -44,11 +44,11 @@
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---campus-store">Participants - Campus Store</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---storage-bins">Participants - Storage Bins</a></li>
       <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---medications">Participants - Medications</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail-activity">Participants - Detail - Activity</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail-registration">Participants - Detail - Registration</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail-case-notes">Participants - Detail - Case Notes</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail-services">Participants - Detail - Services</a></li>
-      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail-incidents">Participants - Detail - Incidents</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---activity">Participants - Detail - Activity</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---registration">Participants - Detail - Registration</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---case-notes">Participants - Detail - Case Notes</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---services">Participants - Detail - Services</a></li>
+      <li><a href="https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---incidents">Participants - Detail - Incidents</a></li>
     </ul>
   </details>
   
