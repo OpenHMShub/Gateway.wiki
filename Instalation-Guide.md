@@ -30,7 +30,7 @@ RITI project uses MS SQL Server as the main database management system for stori
 
 # [Installation on Windows](https://github.com/OpenHMSHub/Documentation/wiki/Windows-Instalation) 
 
-1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation)
+1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#i-ignition-setup)
 
 2. [Microsoft SQL Server Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation)
 
