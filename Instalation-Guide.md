@@ -13,13 +13,13 @@ Key capabilities of the tool:
 ***
 # Requirements
 
-**Ignition 8.1.45 (or higher)**
+**Ignition 8.1.47 (or higher)**
 
 RITI project is developed with Ignition. Ignition is a powerful integrated development environment with everything you need to create virtually any kind of industrial application – SCADA, IIoT, MES and beyond – all on one platform.
 
 In case of version incompatibility, you may receive the following error — “Validation Error: The selected backup is from a future version and cannot be restored in this version of the Ignition Gateway.”
 
-To import a backup, the version of Ignition Gateway must be **8.1.45**. To update Ignition, download the latest version from the official website of [Inductive Automation](https://inductiveautomation.com/downloads/) and perform the update.
+To import a backup, the version of Ignition Gateway must be **8.1.47**. To update Ignition, download the latest version from the official website of [Inductive Automation](https://inductiveautomation.com/downloads/) and perform the update.
 
 **Microsoft SQL Server**
 
