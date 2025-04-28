@@ -40,6 +40,10 @@ RITI project uses MS SQL Server as the main database management system for stori
 
 5. [Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#v-email-profile-setup)
 
+6. [Update Custom Themes](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#vi-update-custom-themes)
+
+7. [Configure User Roles](https://github.com/OpenHMSHub/Documentation/wiki/Window-Instalation#vii-configure-user-roles)
+
 # [Installation on Mac OS](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation) 
 
 1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#i-ignition-setup)
@@ -52,6 +56,10 @@ RITI project uses MS SQL Server as the main database management system for stori
 
 5. [Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#v-email-profile-setup)
 
+6. [Update Custom Themes](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#vi-update-custom-themes)
+
+7. [Configure User Roles](https://github.com/OpenHMSHub/Documentation/wiki/Mac-OS-Instalation#vii-configure-user-roles)
+
 # [Installation on Linux](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation) 
 
 1. [Ignition Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#i-ignition-setup)
@@ -63,3 +71,7 @@ RITI project uses MS SQL Server as the main database management system for stori
 4. [Database Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#iv-database-setup)
 
 5. [Email Profile Setup](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#v-email-profile-setup)
+
+6. [Update Custom Themes](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#vi-update-custom-themes)
+
+7. [Configure User Roles](https://github.com/OpenHMSHub/Documentation/wiki/Linux-Instalation#vii-configure-user-roles)
