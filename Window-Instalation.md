@@ -324,7 +324,7 @@ Choose the method that best suits your environment and workflow.
 
     1. Fill out next form values, then press the Save Changes button:
 
-        * **Name**: name of connection
+        * **Name**: name of connection must be - 'RITIOps'
 
         * **Description(optional)**: description of connection
 
@@ -371,3 +371,44 @@ Choose the method that best suits your environment and workflow.
         * **Username**: email address from which **App Password** was created
 
         * **Password**: App Password that was generated in Google Service on step 1
+
+# VI. Update Custom Themes
+
+1. Clone or download the required com.inductiveautomation.perspective folder from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
+
+2. Replace the files in the correct directory in Ignition:
+
+    * Navigate to the Ignition installation directory. For example, on Windows, it’s usually:
+    ```
+    C:\Program Files\Inductive Automation\Ignition
+    ```
+
+    * Inside the Ignition directory, navigate to:
+    ```
+    C:\Program Files\Inductive Automation\Ignition\data\modules
+    ```
+
+    * Replace all files in `com.inductiveautomation.perspective` folder.
+
+# VII. Configure User Roles
+
+1. Open the Ignition Gateway Web GUI with Administrator credentials and go to: `Config(left-hand menu) → Security → User,Roles`
+
+2. Choose `default` user source, click `More` button -> `manage users` button -> `Roles` Tab
+
+3. Add Roles with name: 
+
+  * `Administrator`
+
+  * `Care Coordinator`
+
+  * `Manager`
+
+  * `Support Coordinator`
+
+  * `Volunteer`
+
+  * `WS Manager`
+
+  * `WS Support Coordinator`
+
