@@ -1,4 +1,4 @@
-|**Pages ↓ User Roles →** | Admin | care_coordinator | manager | support_coordinator | volunteer | wa_manager | ws_support_coordinator |
+|**Pages ↓ User Roles →** | Administrator | Care Coordinator | Manager | Support Coordinator | Volunteer | WS Manager | WS Support Coordinator |
 | ---      | ---       | ---       | ---       | ---       | ---       | ---       | ---       |
 | Overview /data/perspective/client/RITI/OverviewMain | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants /data/perspective/client/RITI/Participants | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
