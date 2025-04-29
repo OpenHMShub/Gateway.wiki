@@ -374,7 +374,7 @@ Choose the method that best suits your environment and workflow.
 
 # VI. Update Custom Themes
 
-1. Clone or download the required com.inductiveautomation.perspective folder from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
+1. Clone or download the required `com.inductiveautomation.perspective` folder from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
 
 2. Replace the files in the correct directory in Ignition:
 
