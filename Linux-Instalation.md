@@ -363,7 +363,7 @@ Choose the method that best suits your environment and workflow.
 
 # VI. Update Custom Themes
 
-1. Clone or download the required com.inductiveautomation.perspective folder from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
+1. Clone or download the required `com.inductiveautomation.perspective` folder from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
 
 2. Replace the files in the correct directory in Ignition:
 
@@ -381,22 +381,19 @@ Choose the method that best suits your environment and workflow.
 
 # VII. Configure User Roles
 
-1. Open the Ignition Gateway Web GUI with Administrator credentials and go to: `Config(left-hand menu) → Security → User,Roles`
+1. Clone or download the required `config.idb` file from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
 
-2. Choose `default` user source, click `More` button -> `manage users` button -> `Roles` Tab
+2. Replace file in the correct directory in Ignition:
 
-3. Add Roles with name: 
+    * Navigate to the Ignition installation directory. For example, on Mac OS, it’s usually:
+    ```
+    /usr/local/bin/ignition
+    ```
 
-  * `Administrator`
+    * Inside the Ignition directory, navigate to:
+    ```
+    /usr/local/bin/ignition/data/db
+    ```
 
-  * `Care Coordinator`
+    * Replace `config.idb` file.
 
-  * `Manager`
-
-  * `Support Coordinator`
-
-  * `Volunteer`
-
-  * `WS Manager`
-
-  * `WS Support Coordinator`
