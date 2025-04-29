@@ -367,7 +367,7 @@ Choose the method that best suits your environment and workflow.
 
 2. Replace the files in the correct directory in Ignition:
 
-    * Navigate to the Ignition installation directory. For example, on Mac OS, it’s usually:
+    * Navigate to the Ignition installation directory. For example, on Linux, it’s usually:
     ```
     /usr/local/bin/ignition
     ```
@@ -385,7 +385,7 @@ Choose the method that best suits your environment and workflow.
 
 2. Replace file in the correct directory in Ignition:
 
-    * Navigate to the Ignition installation directory. For example, on Mac OS, it’s usually:
+    * Navigate to the Ignition installation directory. For example, on Linux, it’s usually:
     ```
     /usr/local/bin/ignition
     ```
