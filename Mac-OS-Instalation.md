@@ -235,7 +235,7 @@ Mac OS does not natively support Microsoft SQL Server, as SQL Server is primaril
 
 ### 2. Database Setup
 
-1. Download DB backup scripts from [GIt Repository](https://github.com/OpenHMSHub/Documentation)(Discovery_Master_Data.sql, Discovery_Schema.sql)
+1. Download DB backup scripts from [GIt Repository](https://github.com/OpenHMSHub/Gateway/tree/main/Database)(Discovery_Master_Data.sql, Discovery_Schema.sql)
 
 1. Create a DB instance and apply backup scripts:
 
@@ -375,7 +375,7 @@ Mac OS does not natively support Microsoft SQL Server, as SQL Server is primaril
 
 # VI. Update Custom Themes
 
-1. Clone or download the required `com.inductiveautomation.perspective` folder from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
+1. Clone or download the required `com.inductiveautomation.perspective` folder from the GitHub [repository](https://github.com/OpenHMSHub/Gateway/tree/main/Configuration)
 
 2. Replace the files in the correct directory in Ignition:
 
@@ -393,7 +393,7 @@ Mac OS does not natively support Microsoft SQL Server, as SQL Server is primaril
 
 # VII. Configure User Roles
 
-1. Clone or download the required `config.idb` file from the GitHub [repository](https://github.com/OpenHMSHub/Documentation)
+1. Clone or download the required `config.idb` file from the GitHub [repository](https://github.com/OpenHMSHub/Gateway/tree/main/Configuration)
 
 2. Replace file in the correct directory in Ignition:
 
