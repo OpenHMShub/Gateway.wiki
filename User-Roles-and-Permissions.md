@@ -1,7 +1,7 @@
 |**Pages ↓ User Roles →** | Administrator | Care Coordinator | Manager | Support Coordinator | Volunteer | WS Manager | WS Support Coordinator |
 | ---      | ---       | ---       | ---       | ---       | ---       | ---       | ---       |
-| Overview /data/perspective/client/RITI/OverviewMain | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Participants /data/perspective/client/RITI/Participants | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Overview /data/perspective/client/HMS/OverviewMain | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Participants /data/perspective/client/HMS/Participants | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Overview | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Referrals | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Case Notes | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
@@ -11,13 +11,13 @@
 | Participants - Suspensions | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Tasks | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Assignments | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✘ |
-| Participants Batch Services /data/perspective/client/RITI/Participants/Batch_Services | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Participants Batch Programs/data/perspective/client/RITI/Participants/Batch_Programs | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Participants Campus Store/data/perspective/client/RITI/Participants/Campus_Store | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Participants Storage Bins/data/perspective/client/RITI/Participants/Storage_Bins | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Participants Medications/data/perspective/client/RITI/Participants/Medications | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Participants Medication Report/data/perspective/client/RITI/Participants/MedicationReport | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Participants - Detaill/data/perspective/client/RITI/Participants/Detail/{participantId} | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Participants Batch Services /data/perspective/client/HMS/Participants/Batch_Services | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Participants Batch Programs/data/perspective/client/HMS/Participants/Batch_Programs | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Participants Campus Store/data/perspective/client/HMS/Participants/Campus_Store | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Participants Storage Bins/data/perspective/client/HMS/Participants/Storage_Bins | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Participants Medications/data/perspective/client/HMS/Participants/Medications | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Participants Medication Report/data/perspective/client/HMS/Participants/MedicationReport | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Participants - Detaill/data/perspective/client/HMS/Participants/Detail/{participantId} | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Detaill - Activity | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Participants - Detaill - Registration | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Participants - Detaill - Referrals | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -29,7 +29,7 @@
 | Participants - Detaill - Reinstatement | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Participants - Detaill - Shelter | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Participants - Detaill - Events | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Shelters/data/perspective/client/RITI/Shelter | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Shelters/data/perspective/client/HMS/Shelter | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Overview | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Waiting List | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Reservations | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
@@ -38,12 +38,12 @@
 | Shelters - Exit Destination | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Schedule | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - ROOM LAYOUT | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Shelters - Detail/data/perspective/client/RITI/Shelter | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Shelters - Detail/data/perspective/client/HMS/Shelter | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Detail - Activity | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Detail - Current Residents | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Detail - Room Layout | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Shelters - Detail - Reservations | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Winter Shelter/data/perspective/client/RITI/WinterShelter | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Winter Shelter/data/perspective/client/HMS/WinterShelter | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Winter Shelter - Overview | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Winter Shelter - Schedule | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Winter Shelter - Attendance | ✔ | ✘ | ✘ | ✘ | ✘ | ✔ | ✔ |
@@ -53,26 +53,26 @@
 | Winter Shelter - Notes | ✔ | ✘ | ✘ | ✘ | ✘ | ✔ | ✔ |
 | Winter Shelter - Support | ✔ | ✘ | ✘ | ✘ | ✘ | ✔ | ✔ |
 | Winter Shelter - Forecast | ✔ | ✘ | ✘ | ✘ | ✘ | ✔ | ✔ |
-| Winter Shelter - Detail/data/perspective/client/RITI/WinterShelter/Congregations/Detail/0/Congregations | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Providers/data/perspective/client/RITI/Providers | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Winter Shelter - Detail/data/perspective/client/HMS/WinterShelter/Congregations/Detail/0/Congregations | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Providers/data/perspective/client/HMS/Providers | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Providers - Overview | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 | Providers -Referrals | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
-| Employers /data/perspective/client/RITI/Employers | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Employers /data/perspective/client/HMS/Employers | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Employers - Overview | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Employers - Applicants | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Vendors/data/perspective/client/RITI/Vendors | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Vendors/data/perspective/client/HMS/Vendors | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Vendors - Overview | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Volunteers/data/perspective/client/RITI/Volunteers | ✔ | ✘ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Volunteers/data/perspective/client/HMS/Volunteers | ✔ | ✘ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Volunteers - Overview | ✔ | ✘ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Events/data/perspective/client/RITI/EventsDiscovery | ✔ | ✔ |   | ✔ | ✘ | ✔ | ✔ |
+| Events/data/perspective/client/HMS/EventsDiscovery | ✔ | ✔ |   | ✔ | ✘ | ✔ | ✔ |
 | Events - Overview | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Weekly Schedule | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Check-In | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Attendance | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Staff Attendance | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Events - Detail/data/perspective/client/RITI/Events/Detail/1/2/Overview | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
+| Events - Detail/data/perspective/client/HMS/Events/Detail/1/2/Overview | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Detail - Details | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Detail - Schedule | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Detail - Attendance | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
 | Events - Detail - Notes | ✔ | ✔ | ✔ | ✔ | ✘ | ✔ | ✔ |
-| Settings/data/perspective/client/RITI/Settings | ✔ | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
+| Settings/data/perspective/client/HMS/Settings | ✔ | ✘ | ✘ | ✘ | ✘ | ✘ | ✘ |
