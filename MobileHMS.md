@@ -1,6 +1,6 @@
-**Discovery** is the mobile version of the project, designed for quick access to important information directly from a phone. The app allows users to view data stored in the database without requiring authentication.
+**MobileHMS** is the mobile version of the project, designed for quick access to important information directly from a phone. The app allows users to view data stored in the database without requiring authentication.
 
-Path: `/data/perspective/client/WinterShelterPortal/Discovery`
+Path: `/data/perspective/client/WinterShelterPortal/MobileHMS`
 
 🔹 Main Tabs: 
 
@@ -14,17 +14,17 @@ Path: `/data/perspective/client/WinterShelterPortal/Discovery`
 
 **Available Tabs and Data Sources:**
 
-[Participants](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#participants)
+[Participants](https://github.com/OpenHMSHub/Documentation/wiki/MobileHMS#participants)
 
-[Participants Detail](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#participants-detail)
+[Participants Detail](https://github.com/OpenHMSHub/Documentation/wiki/MobileHMS#participants-detail)
 
-[Winter Shelter](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#winter-shelter)
+[Winter Shelter](https://github.com/OpenHMSHub/Documentation/wiki/MobileHMS#winter-shelter)
 
-[Winter Shelter Detail](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#winter-shelter-detail)
+[Winter Shelter Detail](https://github.com/OpenHMSHub/Documentation/wiki/MobileHMS#winter-shelter-detail)
 
-[Providers](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#providers)
+[Providers](https://github.com/OpenHMSHub/Documentation/wiki/MobileHMS#providers)
 
-[Providers Detail](https://github.com/OpenHMSHub/Documentation/wiki/Discovery#providers-detail)
+[Providers Detail](https://github.com/OpenHMSHub/Documentation/wiki/MobileHMS#providers-detail)
 
 ***
 
@@ -33,7 +33,7 @@ Path: `/data/perspective/client/WinterShelterPortal/Discovery`
 
 The Participants page is accessible via the Participants button in the bottom menu. It allows users to view a list of all participants registered in the system.
 
-**Path:** `/data/perspective/client/Discovery/`
+**Path:** `/data/perspective/client/MobileHMS/`
 
 **Ignition Designer Path:** `Participants/Dashboard/Participant_Dashboard`
 
@@ -59,9 +59,9 @@ The Participants page is accessible via the Participants button in the bottom me
 
 The Participants Detail page is accessible by clicking on a selected participant from the Participants page. This page provides detailed information about the selected participant, including their case notes and service records.
 
-**Path: **`/data/perspective/client/Discovery/Participants/Detail/{participantId}`
+**Path: **`/data/perspective/client/MobileHMS/Participants/Detail/{participantId}`
 
-**Ignition Designer Path:** (Discovery) `Participants/Detail/Participant_Detail`
+**Ignition Designer Path:** (MobileHMS) `Participants/Detail/Participant_Detail`
 
 **Main Functions:**
 
@@ -99,7 +99,7 @@ The Participants Detail page is accessible by clicking on a selected participant
 
 The Winter Shelter page is accessible via the Winter button in the bottom menu. It allows users to view a list of all congregations registered in the system.
 
-**Path:** `/data/perspective/client/Discovery`
+**Path:** `/data/perspective/client/MobileHMS`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/WinterShelter_Dashboard`
 
@@ -153,7 +153,7 @@ The Winter Shelter Detail pag is accessible by clicking on a selected congragati
 
 The Provider page is accessible via the Proviers button in the bottom menu. It allows users to view a list of all providers registered in the system.
 
-**Path: **`/data/perspective/client/Discovery/Providers`
+**Path: **`/data/perspective/client/MobileHMS/Providers`
 
 **Ignition Designer Path:** `Providers/Dashboard/Provider_Dashboard`
 
@@ -175,7 +175,7 @@ The Provider page is accessible via the Proviers button in the bottom menu. It a
 
 The Providers Detail page is accessible by clicking on a selected provider from the Providers page. This page provides detailed information about the selected provider.
 
-**Path:** `/data/perspective/client/Discovery/Providers/Detail/:trackID/:tab_id`
+**Path:** `/data/perspective/client/MobileHMS/Providers/Detail/:trackID/:tab_id`
 
 **Ignition Designer Path:** `Providers/Detail/Provider_Detail`
 
