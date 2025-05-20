@@ -1,6 +1,6 @@
 # Overview
 
-WinterShelterPortal (WSP) is a secure, web-based application built using Ignition Perspective, designed for congregations and partner organizations participating in the Room In The Inn initiative.
+WinterShelterPortal (WSP) is a secure, web-based application built using Ignition Perspective, designed for congregations and partner organizations participating in the Homeless Management System initiative.
 
 Each organization uses the portal to register, configure, and manage its own shelter offerings — including bed availability, scheduling, and guest information.
 
@@ -15,7 +15,7 @@ Access is granted by an administrator via email invitation.
 
 * Schedule – Manage shelter availability by setting dates, times, and the number of beds offered.
 
-* Support – Create and submit support tickets directly to the RITI administration for assistance or issue reporting.
+* Support – Create and submit support tickets directly to the HMS administration for assistance or issue reporting.
 
 * FAQ -  Provides answers to common questions about using the portal and participating in the Winter Shelter program.
 
@@ -113,7 +113,7 @@ The Support tab enables administrators to manage and process shelter-related req
 
 **Main Functions:**
 
-* Submit new support tickets to RITI administrators
+* Submit new support tickets to HMS administrators
 
 * Track the status of existing tickets
 
