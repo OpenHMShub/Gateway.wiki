@@ -3,15 +3,15 @@
 
 The Overview page is accessible via the Overview button in the left sidebar menu. It provides access to provides access to viewing and managing Hope U and Residential data.
 
-Path: `url /data/perspective/client/RITI/`
+Path: `url /data/perspective/client/HMS/`
 
 **Available Tabs and Data Sources:**
 
-* [Overview Welcome](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-welcome)
+* [Overview Welcome](https://github.com/OpenHMSHub/Documentation/wiki/HMS#overview-welcome)
 
-* [Overview Hope U](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-hope-u)
+* [Overview Hope U](https://github.com/OpenHMSHub/Documentation/wiki/HMS#overview-hope-u)
 
-* [Overview Residential](https://github.com/OpenHMSHub/Documentation/wiki/RITI#overview-residential)
+* [Overview Residential](https://github.com/OpenHMSHub/Documentation/wiki/HMS#overview-residential)
 
 ***
 
@@ -21,7 +21,7 @@ Path: `url /data/perspective/client/RITI/`
 
 The Overview page is accessible via the Overview then Overview button in the left sidebar menu. It provides access to Welcome Page and KPI.
 
-**Path:** `/data/perspective/client/RITI/`
+**Path:** `/data/perspective/client/HMS/`
 
 **Ignition Designer Path:** `Overview/Dashboard/Overview_Dashboard`
 
@@ -38,7 +38,7 @@ The Overview page is accessible via the Overview then Overview button in the lef
 
 This Overview Hope U page is accessible via the Overview then Overview button in the left sidebar menu and then via Hope U tab.
 
-**Path:** `/data/perspective/client/RITI/`
+**Path:** `/data/perspective/client/HMS/`
 
 **Ignition Designer Path:** `Overview/Dashboard/Components/Tabs/Dashboard_HopeU`
 
@@ -68,7 +68,7 @@ This Overview Hope U page is accessible via the Overview then Overview button in
 
 This Overview Hope U page is accessible via the Overview then Overview button in the left sidebar menu and then via Hope U tab.
 
-**Path:** `/data/perspective/client/RITI/`
+**Path:** `/data/perspective/client/HMS/`
 
 **Ignition Designer Path:** `Overview/Dashboard/Components/Tabs/Dashboard_HopeU`
 
@@ -100,47 +100,47 @@ This Overview Hope U page is accessible via the Overview then Overview button in
 
 The Participant page is accessible via the Participant button in the left sidebar menu. It provides access to various sections for creating, managing, and viewing participant-related information.
 
-**Path url:** `/data/perspective/client/RITI/Participants`
+**Path url:** `/data/perspective/client/HMS/Participants`
 
 **Available Tabs and Data Sources:**
 
-* [Participant - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---overview)
+* [Participant - Overview](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participant---overview)
 
-* [Participants - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---referrals)
+* [Participants - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---referrals)
 
-* [Participants - Case Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---case-notes)
+* [Participants - Case Notes](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---case-notes)
 
-* [Participant - Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---services)
+* [Participant - Services](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participant---services)
 
-* [Participants - Drug Screen](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---drug-screen)
+* [Participants - Drug Screen](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---drug-screen)
 
-* [Participants - Incidents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---incidents)
+* [Participants - Incidents](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---incidents)
 
-* [Participant - Suspensions](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---suspensions)
+* [Participant - Suspensions](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participant---suspensions)
 
-* [Participant - Task](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---task)
+* [Participant - Task](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participant---task)
 
-* [Participants - Assignments](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---assignments)
+* [Participants - Assignments](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---assignments)
 
-* [Participants - Batch Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---batch-services)
+* [Participants - Batch Services](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---batch-services)
 
-* [Pticipants - Batch Program](https://github.com/OpenHMSHub/Documentation/wiki/RITI#pticipants---batch-program)
+* [Pticipants - Batch Program](https://github.com/OpenHMSHub/Documentation/wiki/HMS#pticipants---batch-program)
 
-* [Participants - Campus Store](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---campus-store)
+* [Participants - Campus Store](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---campus-store)
 
-* [Participant - Storage Bins](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participant---storage-bins)
+* [Participant - Storage Bins](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participant---storage-bins)
 
-* [Participants - Medications](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---medications)
+* [Participants - Medications](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---medications)
 
-* [Participants - Detail - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---activity)
+* [Participants - Detail - Activity](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---detail---activity)
 
-* [Participants - Detail - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---registration)
+* [Participants - Detail - Registration](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---detail---registration)
 
-* [Participants - Detail - Case Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---case-notes)
+* [Participants - Detail - Case Notes](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---detail---case-notes)
 
-* [Participants - Detail - Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---services)
+* [Participants - Detail - Services](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---detail---services)
 
-* [Participants - Detail - Incidents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#participants---detail---incidents)
+* [Participants - Detail - Incidents](https://github.com/OpenHMSHub/Documentation/wiki/HMS#participants---detail---incidents)
 
 ***
 
@@ -150,7 +150,7 @@ The Participant page is accessible via the Participant button in the left sideba
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu. It provides access to Participant Dashboard, Create and Read Operations with Participants
 
-**Path:** `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/HMS/Participants`
 
 **Ignition Designer Path:** `Participants/Dashboard/Participant_Dashboard`
 
@@ -189,7 +189,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Referrals tab. It provides access to lists of all referrals from participants, along with related statistics
 
-**Path:** `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/HMS/Participants`
 
 **Ignition Designer Path:** `Participants/Referrals/Dashboard/Main/Dashboard_Referrals`
 
@@ -219,7 +219,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Case Notes tab. It provides access all CRUD operations with Case Notes records.
 
-**Path:** `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/HMS/Participants`
 
 **Ignition Designer Path:** `Participants/Case Notes/Dashboard/Main/Dashboard_Case_Notes`
 
@@ -259,7 +259,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Services tab. Provides access to all services applied to participants.
 
-**Path:** `/data/perspective/client/RITI/Participants`
+**Path:** `/data/perspective/client/HMS/Participants`
 
 **Ignition Designer Path:** `Participants/Services/Dashboard/Main/Dashboard_Services`
 
@@ -287,7 +287,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Drug Screen tab. It provides access to lists of all drug screen records from participants, along with related statistics
 
-**Path:** `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/HMS/Participants"`
 
 **Ignition Designer Path:** `Participants/Drug Screen/Dashboard/Main/Dashboard_Drug_Screen`
 
@@ -317,7 +317,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Incidents tab. It provides access to see all Incedents records
 
-**Path:** `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/HMS/Participants"`
 
 **Ignition Designer Path:** `Participants/Incidents/Dashboard/Main/Dashboard_Incidents`
 
@@ -345,7 +345,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Participant page is accessible via the Participant then Overview button in the left sidebar menu and then via Suspensions tab. Provides access to see all Suspensions records
 
-**Path:** `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/HMS/Participants"`
 
 **Ignition Designer Path:** `Participants/Suspensions/Dashboard/Main/Dashboard_Suspensions`
 
@@ -375,7 +375,7 @@ The Participant page is accessible via the Participant then Overview button in t
 
 The Taskpage is accessible via the Task button in the left sidebar menu. It provides access to Create, Update and Read Operations about Tasks
 
-**Path:** `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/HMS/Participants"`
 
 **Ignition Designer Path:** `Participants/Tasks/Dashboard/Main/Dashboard_Task`
 
@@ -409,9 +409,9 @@ M**ain Functions:**
 
 The Assignments page is accessible via the Participant then Assignments button in the left sidebar menu. It provides access to Assignments Dashboard.
 
-**Path:** `"/data/perspective/client/RITI/Participants"`
+**Path:** `"/data/perspective/client/HMS/Participants"`
 
-**Ignition Designer Path:** `(RITI) Participants/Assignments/Dashboard/Dashboard_Assignments`
+**Ignition Designer Path:** `(HMS) Participants/Assignments/Dashboard/Dashboard_Assignments`
 
 **Main Functions:**
 
@@ -441,9 +441,9 @@ The Assignments page is accessible via the Participant then Assignments button i
 
 The  Batch Services page is accessible via the Batch Services  then Overview button in the left sidebar menu. This page allows users to assign services to multiple batch participants simultaneously.
 
-**Path:** `"/data/perspective/client/RITI/Participants/Batch_Services"`
+**Path:** `"/data/perspective/client/HMS/Participants/Batch_Services"`
 
-**Ignition Designer Path:** (RITI) `Participants/Batch/Participant_Batch_Services`
+**Ignition Designer Path:** (HMS) `Participants/Batch/Participant_Batch_Services`
 
 **Main Functions:**
 
@@ -479,9 +479,9 @@ The  Batch Services page is accessible via the Batch Services  then Overview but
 
 The  Batch Program page is accessible via the Participants then Batch Program  button in the left sidebar menu. This page allows users to assign programs to multiple batch participants simultaneously.
 
-**Path:** `"/data/perspective/client/RITI/Participants/Batch_Programs"`
+**Path:** `"/data/perspective/client/HMS/Participants/Batch_Programs"`
 
-**Ignition Designer Path:** `(RITI) Participants/Batch_Program/Participant_Batch_Programs`
+**Ignition Designer Path:** `(HMS) Participants/Batch_Program/Participant_Batch_Programs`
 
 **Main Functions:**
 
@@ -515,9 +515,9 @@ The  Batch Program page is accessible via the Participants then Batch Program  b
 
 The Campus Store page can be accessed by navigating to Participants and then selecting Campus Store from the left sidebar menu. This page provides access to managing internal system points, including awarding rewards and applying penalties.s
 
-**Path:** `"/data/perspective/client/RITI/Participants/Campus_Store"`
+**Path:** `"/data/perspective/client/HMS/Participants/Campus_Store"`
 
-**Ignition Designer Path:** (RITI) `Participants/Campus Store/Participant_Campus_Store`
+**Ignition Designer Path:** (HMS) `Participants/Campus Store/Participant_Campus_Store`
 
 **Main Functions:**
 
@@ -553,9 +553,9 @@ The Campus Store page can be accessed by navigating to Participants and then sel
 
 The Storage Bins page can be accessed by navigating to Participants and then selecting Storage Bins from the left sidebar menu. This page allows assigning participants to one or more storage bins and displays up-to-date information about the bins.
 
-**Path:** `"/data/perspective/client/RITI/Participants/Storage_Bins"`
+**Path:** `"/data/perspective/client/HMS/Participants/Storage_Bins"`
 
-**Ignition Designer Path:** (RITI) `Participants/Storage Bins/Participant_Storage_Bins`
+**Ignition Designer Path:** (HMS) `Participants/Storage Bins/Participant_Storage_Bins`
 
 **Main Functions:**
 
@@ -595,9 +595,9 @@ The Storage Bins page can be accessed by navigating to Participants and then sel
 
 The Medications page can be accessed by navigating to Participants and then selecting Medications from the left sidebar menu. This page allows assigning participants to one or more storage bins and displays up-to-date information about the bins.
 
-**Path**: `"/data/perspective/client/RITI/Participants/Medications"`
+**Path**: `"/data/perspective/client/HMS/Participants/Medications"`
 
-**Ignition Designer Path:** (RITI) `Participants/Medications/Participant_Medications`
+**Ignition Designer Path:** (HMS) `Participants/Medications/Participant_Medications`
 
 **Main Functions:**
 
@@ -634,7 +634,7 @@ The Medications page can be accessed by navigating to Participants and then sele
 
 The Activity page can be accessed via the Activity tab button in the participant details. It provides general information about all the events and actions taken with the participant.
 
-**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/HMS/Participants/Detail/{participantId}"`
 
 **Ignition Designer Path:** `Participants/Activity/Tabs/ActivityFeed`
 
@@ -662,9 +662,9 @@ The Activity page can be accessed via the Activity tab button in the participant
 
 The Registration page is accessible via the Registration tab in the participant details. It allows viewing and editing the participant’s registration information.
 
-**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/HMS/Participants/Detail/{participantId}"`
 
-**Ignition Designer Path:** (RITI) `Participants/Registration/Detail/RegistrationDetail`
+**Ignition Designer Path:** (HMS) `Participants/Registration/Detail/RegistrationDetail`
 
 **Main Functions:**
 
@@ -698,9 +698,9 @@ The Registration page is accessible via the Registration tab in the participant 
 
 The Case Notes page is accessible via the Case Notes tab in the participant details. It provides access to create, read, update, and delete case notes for the participant.
 
-**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/HMS/Participants/Detail/{participantId}"`
 
-**Ignition Designer Path:** (RITI) `Participants/Case Notes/Detail/Main/CaseNotesDetail`
+**Ignition Designer Path:** (HMS) `Participants/Case Notes/Detail/Main/CaseNotesDetail`
 
 **Main Functions:**
 
@@ -734,9 +734,9 @@ The Case Notes page is accessible via the Case Notes tab in the participant deta
 
 The Services page is accessible via the Services tab in the participant details. It allows creating, reading, updating, and deleting records to assign the participant to a service.
 
-**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/HMS/Participants/Detail/{participantId}"`
 
-**Ignition Designer Path:** (RITI) `Participants/Services/Detail/Main/ServicesDetail`
+**Ignition Designer Path:** (HMS) `Participants/Services/Detail/Main/ServicesDetail`
 
 **Main Functions:**
 
@@ -774,9 +774,9 @@ The Services page is accessible via the Services tab in the participant details.
 
 The Incidents page is accessible via the Incidents tab in the participant details. It provides access to create, read, update, and delete incident records for the participant.
 
-**Path:** `"data/perspective/client/RITI/Participants/Detail/{participantId}"`
+**Path:** `"data/perspective/client/HMS/Participants/Detail/{participantId}"`
 
-**Ignition Designer Path:** (RITI) `Participants/Incidents/Detail/Main/IncidentsDetail`
+**Ignition Designer Path:** (HMS) `Participants/Incidents/Detail/Main/IncidentsDetail`
 
 **Main Functions:**
 
@@ -808,33 +808,33 @@ The Incidents page is accessible via the Incidents tab in the participant detail
 
 The Shelter page is accessible via the Shelter button in the left sidebar menu. This page provides access to the list of existing shelters, waiting list, reservations, room availability, current residents, exit destination, schedule and room layout.
 
-**Path url:** `"/data/perspective/client/RITI/Shelter"`
+**Path url:** `"/data/perspective/client/HMS/Shelter"`
 
 **Available Tabs and Data Sources:** 
 
-[Shelter Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-overview)
+[Shelter Overview](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-overview)
 
-[Shelter Waiting List](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-waitlist)
+[Shelter Waiting List](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-waitlist)
 
-[Shelter Reservations](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-reservations)
+[Shelter Reservations](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-reservations)
 
-[Shelter Room Availability](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-room-availability)
+[Shelter Room Availability](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-room-availability)
 
-[Shelter Current Residents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-current-residents)
+[Shelter Current Residents](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-current-residents)
 
-[Shelter Exit Destination](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-exit-destination)
+[Shelter Exit Destination](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-exit-destination)
 
-[Shelter Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-schedule)
+[Shelter Schedule](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-schedule)
 
-[Shelter Room Layout](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-room-layout)
+[Shelter Room Layout](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-room-layout)
 
-[Shelter Detail Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-activity)
+[Shelter Detail Activity](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-detail-activity)
 
-[Shelter Detail Current Residents](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-current-residents)
+[Shelter Detail Current Residents](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-detail-current-residents)
 
-[Shelter Detail Room Layout](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-room-layout)
+[Shelter Detail Room Layout](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-detail-room-layout)
 
-[Shelter Detail Reservations](https://github.com/OpenHMSHub/Documentation/wiki/RITI#shelter-detail-reservations)
+[Shelter Detail Reservations](https://github.com/OpenHMSHub/Documentation/wiki/HMS#shelter-detail-reservations)
 
 ***
 
@@ -844,7 +844,7 @@ The Shelter page is accessible via the Shelter button in the left sidebar menu. 
 
 This Shelter Overview page is accessible via the Shelter then Overview button in the left sidebar menu. It displays KPI’s, provides access to search through shelter dashboard and view detailed info about shelter.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Dashboard/Shelter_Dashboard`
 
@@ -874,7 +874,7 @@ This Shelter Overview page is accessible via the Shelter then Overview button in
 
 This Shelter Waitlist page is accessible via the Shelter then Wait List button in the left sidebar menu. It displays Waiting List, provides access to view detailed info about participant.
 
-**Path:** `/data/perspective/client/RITI/Shelter/:tab_id`
+**Path:** `/data/perspective/client/HMS/Shelter/:tab_id`
 
 **Ignition Designer Path:** `Shelter/Waiting List/WaitListDetail`
 
@@ -896,7 +896,7 @@ This Shelter Waitlist page is accessible via the Shelter then Wait List button i
 
 This Shelter Reservations page is accessible via the Shelter then Overview button in the left sidebar menu and then via Reservations tab. It displays Reservation Dashboard, provides access to reservation creation to all users, except volunteer.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Dashboard/Components/Tabs/Reservations_Shelter`
 
@@ -922,7 +922,7 @@ Database:
 
 This Shelter Room Availability page is accessible via the Shelter then Overview button in the left sidebar menu and then via Room Availability tab. It displays R Dashboard, provides access to reservation creation to all users, except volunteer.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Availabiliy/Availability_Main`
 
@@ -948,7 +948,7 @@ This Shelter Room Availability page is accessible via the Shelter then Overview 
  
 This Shelter Current Residents page is accessible via the Shelter then Overview button in the left sidebar menu and then via Current Residents tab. It displays Current Residents Dashboard, provides access to resident check out and to download PDF and Excel format of table.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Dashboard/Components/Tabs/CurrentResidents_Shelter`
 
@@ -973,7 +973,7 @@ This Shelter Current Residents page is accessible via the Shelter then Overview 
 
 This Shelter Exit Destination page is accessible via the Shelter then Overview button in the left sidebar menu and then via Exit Destination tab. It displays Exit Destination Dashboard, provides access to download PDF and Excel format of table.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Dashboard/Components/Tabs/ExitDestination_Shelter`
 
@@ -995,7 +995,7 @@ This Shelter Exit Destination page is accessible via the Shelter then Overview b
 
 This Shelter Schedule page is accessible via the Shelter then Overview button in the left sidebar menu and then via Schedule tab. It displays Schedule Dashboard, provides access to view detailed info about selected bed.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Schedule/Schedule_Main`
 
@@ -1019,7 +1019,7 @@ This Shelter Schedule page is accessible via the Shelter then Overview button in
 
 This Shelter Room Layout page is accessible via the Shelter then Overview button in the left sidebar menu and then via Shelter Room Layout tab. It displays Room Layout, provides access to download Room Layout in PDF format.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/:tab_id"`
+**Path:** `"/data/perspective/client/HMS/Shelter/:tab_id"`
 
 **Ignition Designer Path:** `Shelter/Room Layout/Room_Layout_Dashboard`
 
@@ -1042,7 +1042,7 @@ Database:
 
 The Shelter Detail Activity page is accessible via the Shelter button in Dashboards, and then via the Activity tab. It displays detailed info about shelter, KPI’s, provides access to view check-in/check out activity.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+**Path:** `"/data/perspective/client/HMS/Shelter/Detail/:shelterID"`
 
 **Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
@@ -1066,7 +1066,7 @@ Database:
 
 The Shelter Detail Current Residents page is accessible via the Shelter button in Dashboards, and then via the Current Residents tab. It displays shelter current residents dashboard and provides access to check-in/check-out features.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+**Path:** `"/data/perspective/client/HMS/Shelter/Detail/:shelterID"`
 
 **Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
@@ -1088,7 +1088,7 @@ Database:
 
 The Shelter Detail Room Layout page is accessible via the Shelter button in Dashboards, and then via the Room Layout tab. It displays detailed info about shelter room layout.
 
-**Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+**Path:** `"/data/perspective/client/HMS/Shelter/Detail/:shelterID"`
 
 **Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
@@ -1108,7 +1108,7 @@ Database:
 
 The Shelter Detail Current Residents page is accessible via the Shelter button in Dashboards, and then via the Current Residents tab. It displays shelter reservations dashboard and provides access to reservation features.
 
-* **Path:** `"/data/perspective/client/RITI/Shelter/Detail/:shelterID"`
+* **Path:** `"/data/perspective/client/HMS/Shelter/Detail/:shelterID"`
 
 **Ignition Designer Path:** `Shelter/Detail/Shelter_Detail`
 
@@ -1134,45 +1134,45 @@ The Shelter Detail Current Residents page is accessible via the Shelter button i
 
 The Winter Shelter page is accessible to all users except volunteers. It is located in the right sidebar and provides centralized access to all Winter Shelter features.
 
-**Url:** `data/perspective/client/RITI/WinterShelter`
+**Url:** `data/perspective/client/HMS/WinterShelter`
 
 Available Tabs and Data Sources:
 
-[Winter Shelter - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---overview)
+[Winter Shelter - Overview](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---overview)
 
-[Winter Shelter - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---schedule)
+[Winter Shelter - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---schedule)
 
-[Winter Shelter - Attendance](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---attendance)
+[Winter Shelter - Attendance](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---attendance)
 
-[Winter Shelter - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---registration)
+[Winter Shelter - Registration](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---registration)
 
-[Winter Shelter - Congregation](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---congregation)
+[Winter Shelter - Congregation](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---congregation)
 
-[Winter Shelter - Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---notes)
+[Winter Shelter - Notes](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---notes)
 
-[Winter Shelter - Forecast](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---forecast)
+[Winter Shelter - Forecast](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---forecast)
 
-[Winter Shelter - Support](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter---support)
+[Winter Shelter - Support](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter---support)
 
-[Winter Shelter Details](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details)
+[Winter Shelter Details](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details)
 
-[Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
+[Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---activity)
 
-[Winter Shelter Details - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---registration)
+[Winter Shelter Details - Registration](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---registration)
 
-[Winter Shelter Details - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---schedule)
+[Winter Shelter Details - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---schedule)
 
-[Winter Shelter Details - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---volunteers)
+[Winter Shelter Details - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---volunteers)
 
-[Winter Shelter Details - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---referrals)
+[Winter Shelter Details - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---referrals)
 
-[Winter Shelter Details - Support](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---support)
+[Winter Shelter Details - Support](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---support)
 
-[Winter Shelter Details - Tasks](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---tasks)
+[Winter Shelter Details - Tasks](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---tasks)
 
-[Winter Shelter Details - Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---notes)
+[Winter Shelter Details - Notes](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---notes)
 
-[Winter Shelter Details - FAQ](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---faq)
+[Winter Shelter Details - FAQ](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---faq)
 
 ***
 
@@ -1184,7 +1184,7 @@ The Overview tab provides comprehensive information about all congregations, inc
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Overview`
 
@@ -1204,7 +1204,7 @@ The Overview tab provides comprehensive information about all congregations, inc
 
 * open Nightly Tickets popup
 
-* open data/perspective/client/RITI/WinterShelter/cancelationsAdditions page
+* open data/perspective/client/HMS/WinterShelter/cancelationsAdditions page
 
 * open Registration tab
 
@@ -1218,7 +1218,7 @@ The Schedule tab enables administrators, WS Managers, and WS Support Coordinator
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Schedule`
 
@@ -1250,7 +1250,7 @@ Attendance tab displays a table with information about active meetings and parti
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Attendance`
 
@@ -1270,7 +1270,7 @@ The registration tab gives administrator, WS Manager and WS Support Coordinator 
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Registrations_Remove`
 
@@ -1296,7 +1296,7 @@ The congregation tab gives administrator, WS Manager and WS Support Coordinator 
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Congregations_Remove`
 
@@ -1312,7 +1312,7 @@ The congregation tab gives administrator, WS Manager and WS Support Coordinator 
 
 * open docked window
 
-* open /data/perspective/client/RITI/WinterShelter/Congregations/Detail page [Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
+* open /data/perspective/client/HMS/WinterShelter/Congregations/Detail page [Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---activity)
 
 ![image](https://github.com/user-attachments/assets/9016b9aa-8c2a-471b-99ed-419fc34544cc)
 
@@ -1326,7 +1326,7 @@ The tasks tab gives administrator, WS Manager and WS Support Coordinator ability
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Tasks`
 
@@ -1350,7 +1350,7 @@ The notes tab allows administrators to create and manage notes, while other user
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** ``WinterShelter/Notes/Dashboard_Notes
 
@@ -1362,7 +1362,7 @@ The notes tab allows administrators to create and manage notes, while other user
 
 * open docked window
 
-* open /data/perspective/client/RITI/WinterShelter/Congregations/Detail [Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
+* open /data/perspective/client/HMS/WinterShelter/Congregations/Detail [Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---activity)
 
 ![image](https://github.com/user-attachments/assets/998d2559-a128-442e-acf4-e0d776770c49)
 
@@ -1376,7 +1376,7 @@ The forecast tab shows the forecasts to the administrator, WS Manager, and WS Su
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter"`
 
 **Ignition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Forecast`
 
@@ -1415,27 +1415,27 @@ The Support tab enables the creation of new tickets for the administrator, WS Ma
 
 The Winter Shelter Details page is accessible to all users except volunteers. To open it, users must double-click a specific entry in the Congregation tab. This page provides centralized access to all information related to the Winter Shelter.
 
-**Url:** `"/data/perspective/client/RITI/WinterShelter/Congregations/Detail/0/Congregations"`
+**Url:** `"/data/perspective/client/HMS/WinterShelter/Congregations/Detail/0/Congregations"`
 
 Available Tabs and Data Sources:
 
-[Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---activity)
+[Winter Shelter Details - Activity](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---activity)
 
-[Winter Shelter Details - Registration](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---registration)
+[Winter Shelter Details - Registration](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---registration)
 
-[Winter Shelter Details - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---schedule)
+[Winter Shelter Details - Schedule](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---schedule)
 
-[Winter Shelter Details - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---volunteers)
+[Winter Shelter Details - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---volunteers)
 
-[Winter Shelter Details - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---referrals)
+[Winter Shelter Details - Referrals](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---referrals)
 
-[Winter Shelter Details - Support](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---support)
+[Winter Shelter Details - Support](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---support)
 
-[Winter Shelter Details - Tasks](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---tasks)
+[Winter Shelter Details - Tasks](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---tasks)
 
-[Winter Shelter Details - Notes](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---notes)
+[Winter Shelter Details - Notes](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---notes)
 
-[Winter Shelter Details - FAQ](https://github.com/OpenHMSHub/Documentation/wiki/RITI#winter-shelter-details---faq)
+[Winter Shelter Details - FAQ](https://github.com/OpenHMSHub/Documentation/wiki/HMS#winter-shelter-details---faq)
 
 *** 
 
@@ -1447,7 +1447,7 @@ The Activity tab provides users with the ability to view and filter the most rec
 
 **Page Overview:**
 
-**Path:** `"/data/perspective/client/RITI/WinterShelter/Congregations/Detail"`
+**Path:** `"/data/perspective/client/HMS/WinterShelter/Congregations/Detail"`
 
 **Ignition Designer Path:** `WinterShelterGlobal/Detail/Tabs/Detail_ActivityRemove`
 
@@ -1461,7 +1461,7 @@ The Registration tab provides the administrator with a way to record new fee inf
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** `WinterShelterGlobal/Registration/Detail/RegistrationDetail`
 
@@ -1497,7 +1497,7 @@ The Schedule tab gives the user access to the schedule for a specific congregati
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** `WinterShelterGlobal/Detail/Tabs/Detail_Schedule`
 
@@ -1511,7 +1511,7 @@ The Volunteers tab provides users with the ability to manage volunteer informati
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** `WinterShelter/Volunteers/Detail/Main/WinterShelterVolunteersDetail`
 
@@ -1529,7 +1529,7 @@ The Volunteers tab designed for convenient management of booking and service pro
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** 
 
@@ -1549,7 +1549,7 @@ The Support tab enables administrators to manage and process shelter-related req
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** `WinterShelter/Support/Dashboard/Main/Dashboard_Support `
 
@@ -1571,7 +1571,7 @@ The Tasks tab displays a table of booking information for administrators, includ
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 I**gnition Designer Path:** `WinterShelter/Dashboard/Tabs/Dashboard_Tasks`
 
@@ -1611,7 +1611,7 @@ The FAQ tab offers responses to common questions and relevant contact informatio
 
 **Page Overview:**
 
-**Path:** `/data/perspective/client/RITI/WinterShelter/Congregations/Detail`
+**Path:** `/data/perspective/client/HMS/WinterShelter/Congregations/Detail`
 
 **Ignition Designer Path:** `WinterShelterGlobal/Detail/Tabs/Detail_FAQ`
 
@@ -1631,7 +1631,7 @@ The FAQ tab offers responses to common questions and relevant contact informatio
 
 The Providers page is accessible via the Providers then Overview button in the left sidebar menu. It provides access to Providers Dashboard, Create and Read information about Providers
 
-**Path:** `/data/perspective/client/RITI/Providers`
+**Path:** `/data/perspective/client/HMS/Providers`
 
 Ignition Designer Path: `Providers/Dashboard/Provider_Dashboard`
 
@@ -1685,9 +1685,9 @@ Make CRUD operations related to Vendor data(organization.VendorContacts, organiz
 
 Available Tabs:
 
-[Vendor - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor---overview)
+[Vendor - Overview](https://github.com/OpenHMSHub/Documentation/wiki/HMS#vendor---overview)
 
-[Vendor Details](https://github.com/OpenHMSHub/Documentation/wiki/RITI#vendor-details)
+[Vendor Details](https://github.com/OpenHMSHub/Documentation/wiki/HMS#vendor-details)
 
 ***
 
@@ -1703,7 +1703,7 @@ Vendor Overview Page allows Authenticated users to view, add, and edit vendors i
 
 **Page Name:** Overview
 
-**Path:** `/data/perspective/client/RITI/Vendors`
+**Path:** `/data/perspective/client/HMS/Vendors`
 
 Main Functions:
 
@@ -1732,7 +1732,7 @@ Page Overview
 
 **Purpose:** Viewving and managing Vendors Contacts and Notes data
 
-**Path:** `/data/perspective/client/RITI/Vendors`
+**Path:** `/data/perspective/client/HMS/Vendors`
 
 **Ignition Designer Path:** `Vendors/Detail/Vendor_Detail`
 
@@ -1762,7 +1762,7 @@ Main Functions:
 
 **Page Name:** Service
 
-**Path:** `/data/perspective/client/RITI/Volunteers/Service`
+**Path:** `/data/perspective/client/HMS/Volunteers/Service`
 
 **Main Functions:**
 
@@ -1790,7 +1790,7 @@ Database:
 
 **Page Name:** Report
 
-**Path:** `/data/perspective/client/RITI/Volunteers/Report`
+**Path:** `/data/perspective/client/HMS/Volunteers/Report`
 
 **Main Functions:**
 
@@ -1814,17 +1814,17 @@ Database:
  
 The Events page is accessible via the Events button in the left sidebar menu. It provides access to all event-related functionality, including viewing past events, statistics, creating new events, and managing participants' involvement.
 
-**Path:** `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/HMS/EventsDiscovery`
 
 **Available Tabs and Data Sources:**
 
-[Events - Overview](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---overview)
+[Events - Overview](https://github.com/OpenHMSHub/Documentation/wiki/HMS#events---overview)
 
-[Events - Weekly Shcedule](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---weekly-shcedule)
+[Events - Weekly Shcedule](https://github.com/OpenHMSHub/Documentation/wiki/HMS#events---weekly-shcedule)
 
-[Events - Check-In](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---check-in)
+[Events - Check-In](https://github.com/OpenHMSHub/Documentation/wiki/HMS#events---check-in)
 
-[Events - Attendance](https://github.com/OpenHMSHub/Documentation/wiki/RITI#events---attendance)
+[Events - Attendance](https://github.com/OpenHMSHub/Documentation/wiki/HMS#events---attendance)
 
 ***
 
@@ -1834,11 +1834,11 @@ The Events page is accessible via the Events button in the left sidebar menu. It
 
 The Events page can be accessed by selecting the Events button in the left sidebar menu. It provides the ability to view the history of all events, view event statistics, create new events, and see the details of a selected event.
 
-**Path:** `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/HMS/EventsDiscovery`
 
 **Ignition Designer Path:** 
 
-* (RITI) `Events/ParticipantEvents/Overview/Dashboard/Overview_Dashboard`
+* (HMS) `Events/ParticipantEvents/Overview/Dashboard/Overview_Dashboard`
 
 * `Events/ParticipantEvents/Registration/Dashboard/RegisterEvent (Dock)`
 
@@ -1876,7 +1876,7 @@ The Events page can be accessed by selecting the Events button in the left sideb
 
 The Weekly Schedule page is accessible by selecting the Events button in the left sidebar menu and then navigating to the Weekly Schedule tab. It provides access to a calendar view of events and scheduled entries.
 
-**Path:** `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/HMS/EventsDiscovery`
 
 **Ignition Designer Path:** `Participants/Case Notes/Dashboard/Main/Dashboard_Case_Notes`
 
@@ -1908,9 +1908,9 @@ The Weekly Schedule page is accessible by selecting the Events button in the lef
 
 The The Check-In page is accessible by selecting the Events button in the left sidebar menu and then navigating to the Check-In tab. It allows users to assign one or multiple participants to a selected event.
 
-**Path:** `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/HMS/EventsDiscovery`
 
-**Ignition Designer Path:** (RITI) `Events/ParticipantEvents/CheckIn/Dashboard/Event_CheckIn`
+**Ignition Designer Path:** (HMS) `Events/ParticipantEvents/CheckIn/Dashboard/Event_CheckIn`
 
 **Main Functions:**
 
@@ -1938,9 +1938,9 @@ Database
 
 The The Attendance page is accessible by selecting the Events button in the left sidebar menu and then navigating to the Attendance tab. It  provides statistics and history about all events and participant attendance.
 
-**Path:** `/data/perspective/client/RITI/EventsDiscovery`
+**Path:** `/data/perspective/client/HMS/EventsDiscovery`
 
-**Ignition Designer Path:** (RITI) `Events/ParticipantEvents/Attendance/Dashboard/AttendanceHistory`
+**Ignition Designer Path:** (HMS) `Events/ParticipantEvents/Attendance/Dashboard/AttendanceHistory`
 
 **Main Functions:**
 
@@ -1975,29 +1975,29 @@ The The Attendance page is accessible by selecting the Events button in the left
 
 The System Settings page is accessible to users only with the admin role via the Settings button located at the bottom of the left sidebar menu. This page provides administrators with centralized access to all site functionalities.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Path:** (RITI) `Settings/Dashboard/Settings_Dashboard`
+**Ignition Path:** (HMS) `Settings/Dashboard/Settings_Dashboard`
 
 **Available Tabs and Data Sources:**
 
-[Settings - Humans](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---humans)
+[Settings - Humans](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---humans)
 
-[Settings - Merge](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---merge)
+[Settings - Merge](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---merge)
 
-[Settings - Staff](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---staff)
+[Settings - Staff](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---staff)
 
-[Settings - Congregation](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---congregation)
+[Settings - Congregation](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---congregation)
 
-[Settings - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---volunteers)
+[Settings - Volunteers](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---volunteers)
 
-[Settings - Programs](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---programs)
+[Settings - Programs](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---programs)
 
-[Settings - Services](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---services)
+[Settings - Services](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---services)
 
-[Settings - Events](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---events)
+[Settings - Events](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---events)
 
-[Settings - Shelter](https://github.com/OpenHMSHub/Documentation/wiki/RITI#settings---shelter)
+[Settings - Shelter](https://github.com/OpenHMSHub/Documentation/wiki/HMS#settings---shelter)
 
 ***
 
@@ -2007,9 +2007,9 @@ The System Settings page is accessible to users only with the admin role via the
 
 The Humans tab is the first tab within the Settings page, accessible via Humans tab. It provides access all CRUD operations with Case Notes records.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Settings/Humans/Dashboard/Main/DashboardHumans`
+**Ignition Designer Path:** (HMS) `Settings/Humans/Dashboard/Main/DashboardHumans`
 
 **Main Functions:**
 
@@ -2035,9 +2035,9 @@ The Humans tab is the first tab within the Settings page, accessible via Humans 
 
 The Merge tab is the second tab within the Settings page, accessible via Merge tab. It allows users to resolve duplicate entries by merging two selected participant profiles into a single, unified record.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Settings/Merge/MergeParticipants`
+**Ignition Designer Path:** (HMS) `Settings/Merge/MergeParticipants`
 
 **Main Functions:**
 
@@ -2071,9 +2071,9 @@ The Merge tab is the second tab within the Settings page, accessible via Merge t
 
 The Staff tab is accessible through the Settings page. It provides access to the creation and management of user accounts, including assigning various roles such as Administrator, Manager, Volunteer, and others.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Settings/Staff/Dashboard/Main/DashboardStaffSettings`
+**Ignition Designer Path:** (HMS) `Settings/Staff/Dashboard/Main/DashboardStaffSettings`
 
 **Main Functions:**
 
@@ -2109,9 +2109,9 @@ The Staff tab is accessible through the Settings page. It provides access to the
 
 The Congregation tab is accessible through the Settings page. It allows users (Admin) to view all congregations and edit their information.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Settings/Congregations/Dashboard/Main/DashboardCongregationSettings`
+**Ignition Designer Path:** (HMS) `Settings/Congregations/Dashboard/Main/DashboardCongregationSettings`
 
 **Main Functions:**
 
@@ -2145,9 +2145,9 @@ The Congregation tab is accessible through the Settings page. It allows users (A
 
 The Volunteers tab is accessible through the Settings page. It allows users (Admin) to view all volunteers.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Settings/Volunteers/Dashboard/Main/DashboardVolunteerSettings`
+**Ignition Designer Path:** (HMS) `Settings/Volunteers/Dashboard/Main/DashboardVolunteerSettings`
 
 **Main Functions:**
 
@@ -2171,9 +2171,9 @@ The Volunteers tab is accessible through the Settings page. It allows users (Adm
 
 The Programs tab is accessible through the Settings page. It allows users (Admin) to view all Programs, create new or edit their information.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Settings/Programs/Dashboard/Main/DashboardProgramsSettings`
+**Ignition Designer Path:** (HMS) `Settings/Programs/Dashboard/Main/DashboardProgramsSettings`
 
 **Main Functions:**
 
@@ -2207,9 +2207,9 @@ The Programs tab is accessible through the Settings page. It allows users (Admin
 
 The Services tab is accessible through the Settings page. It allows users (Admin) to view all Services , create new or edit their information.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI)  `Settings/Services/Dashboard/Main/DashboardServicesSettings`
+**Ignition Designer Path:** (HMS)  `Settings/Services/Dashboard/Main/DashboardServicesSettings`
 
 **Main Functions:**
 
@@ -2243,9 +2243,9 @@ The Services tab is accessible through the Settings page. It allows users (Admin
 
 The Events tab is accessible through the Settings page. It allows users (Admin) to configure parameters required for creating new events.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path: (RITI)** `Events/ParticipantEvents/Settings/EventsSettings`
+**Ignition Designer Path: (HMS)** `Events/ParticipantEvents/Settings/EventsSettings`
 
 **Main Functions:**
 
@@ -2281,9 +2281,9 @@ The Events tab is accessible through the Settings page. It allows users (Admin) 
 
 The Shelter tab is accessible through the Settings page. It allows users (Admin) to view and manage all shelters in the system.
 
-**Path:** `/data/perspective/client/RITI/Settings`
+**Path:** `/data/perspective/client/HMS/Settings`
 
-**Ignition Designer Path:** (RITI) `Shelter/Settings/Settings`
+**Ignition Designer Path:** (HMS) `Shelter/Settings/Settings`
 
 **Main Functions:**
 
