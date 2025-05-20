@@ -1,4 +1,4 @@
-# RITI
+# HMS
 ```mermaid
 classDiagram
 direction BT
