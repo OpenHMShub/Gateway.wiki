@@ -217,8 +217,8 @@ class ColdWeatherReportData {
    int ghUtilization
    int congregationalBeds
    int congregationalBedsUtilization
-   int totalBedsCapacityRITI
-   int totalBedsUtilizedRITI
+   int totalBedsCapacityHMS
+   int totalBedsUtilizedHMS
    int addedBeds
    int unUtilizedBeds
    varchar(500) notes
@@ -750,7 +750,7 @@ class HopeUDashboard {
    int dayCensus
    int showers
    int laundry
-   int mailCheckRITI
+   int mailCheckHMS
    int morningNews
    int noOfClasses
    int classAttendance
@@ -1333,7 +1333,7 @@ class Qualifier {
    datetime timeCreated
    int ID
 }
-class RITILinks {
+class HMSLinks {
    varchar(100) name
    varchar(250) url
    datetime timeCreated
@@ -1681,7 +1681,7 @@ class Support {
    datetime completedDate
    int statusId
    nvarchar(100) congregationNotes
-   nvarchar(100) RITINotes
+   nvarchar(100) HMSNotes
    int staffId
    int priority
    nvarchar(100) Contact
@@ -3463,7 +3463,7 @@ class HopeUDashboard {
    int dayCensus
    int showers
    int laundry
-   int mailCheckRITI
+   int mailCheckHMS
    int morningNews
    int noOfClasses
    int classAttendance
@@ -4219,8 +4219,8 @@ class ColdWeatherReportData {
    int ghUtilization
    int congregationalBeds
    int congregationalBedsUtilization
-   int totalBedsCapacityRITI
-   int totalBedsUtilizedRITI
+   int totalBedsCapacityHMS
+   int totalBedsUtilizedHMS
    int addedBeds
    int unUtilizedBeds
    varchar(500) notes
@@ -4590,7 +4590,7 @@ class Support {
    datetime completedDate
    int statusId
    nvarchar(100) congregationNotes
-   nvarchar(100) RITINotes
+   nvarchar(100) HMSNotes
    int staffId
    int priority
    nvarchar(100) Contact
