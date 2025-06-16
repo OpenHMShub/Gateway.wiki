@@ -105,12 +105,8 @@ Choose the method that best suits your environment and workflow.
     1. Download and run the installer. Follow the on-screen instructions to complete the installation.
 
 2. **Pull the Microsoft SQL Server Image**
-    1. Open Terminal and run the command to download msql-server Image :
+    1. Open Terminal and run the command to download msql-server Image and to start the container:
         > Image documentation link [Docker Hub](https://hub.docker.com/r/microsoft/mssql-server)
-        ```
-        docker pull mcr.microsoft.com/mssql/server
-        ```
-    1. Wait for the end of downloading the image and run this command to start the container:
         ```
         docker run --name databaseSQL -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=Strongpass1!1010" -p 1433:1433 -d mcr.microsoft.com/mssql/server:2019-CU14-ubuntu-20.04
         ```
