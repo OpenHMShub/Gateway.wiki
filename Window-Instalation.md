@@ -43,7 +43,7 @@ Choose the method that best suits your environment and workflow.
     1. Open Terminal and run the command to download the Ignition image:
         > Image documentation link [Docker Hub](https://hub.docker.com/r/inductiveautomation/ignition)
         ```
-        docker pull inductiveautomation/ignition
+        docker pull inductiveautomation/ignition:8.1.47
         ```
 
     1. Wait for the end of downloading the image and run this command to run the container:<br/> 
