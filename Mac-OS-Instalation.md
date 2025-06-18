@@ -50,7 +50,7 @@ Choose the method that best suits your environment and workflow.
     1. Open Terminal and run the command to download the Ignition image:
         > Image documentation link [Docker Hub](https://hub.docker.com/r/inductiveautomation/ignition)
         ```
-        docker pull inductiveautomation/ignition
+        docker pull inductiveautomation/ignition:8.1.47
         ```
 
     1. Wait for the end of downloading the image and run this command to run the container:<br/> 
@@ -109,7 +109,7 @@ Mac OS does not natively support Microsoft SQL Server, as SQL Server is primaril
     1. Open Terminal and run the command to download msql-server Image :
         > Image documentation link [Docker Hub](https://hub.docker.com/r/microsoft/mssql-server)
         ```
-        docker pull mcr.microsoft.com/mssql/server
+        docker pull mcr.microsoft.com/mssql/server:2019-CU14-ubuntu-20.04
         ```
     1. Wait for the end of downloading the image and run this command to start the container:
         ```
